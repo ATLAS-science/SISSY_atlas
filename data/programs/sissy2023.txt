@@ -1,0 +1,17 @@
+# SISSY 2023 (10th SISSY), held with ACSOS (ICAC) 2023
+# source: dblp (conf/acsos); https://sissy.telecom-paristech.fr/2023/program.htm (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+A Data-Driven Approach for Modeling Unknown Multi-Scale Systems | Marius Pol {Marius Pol Dblpbgixchhe}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+Abnormal Behaviour Detection of Self-Adaptive Agents in Traffic Environments | Martin Goller {Martin Goller Dblpcgdxddaj}; Ingo Thomsen {Ingo Thomsen Dblpbjjxieih}; Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Disjoint Lookups in Kademlia for Random IDs | Henner Heck {Henner Heck Dblpbiaxfijg}; Arno Wacker {Arno Wacker Dblpcjxcjii}
+Engage-Envision-Enact: Self-Organised Governance for Self-Improving Socio-Technical Systems | Asimina Mertzani {Asimina Mertzani Dblpdccxhijh}; Matthew Scott {Matthew Scott Dblpjcxbbabaye}; Ciske Smit {Ciske Smit Dblpdgaxhhaf}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+From Social Robots to Autonomous Surface Vessels' Navigation | Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}; Tom Beyer {Tom Beyer Dblpdgfxcgbh}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Self-Explanation as a Basis for Self-Integration - The Autonomous Passenger Ferry Scenario | Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}; Lukas Haschke {Lukas Haschke Dblpchcxeddd}; Dirk Nowotka {Dirk Nowotka Dblpjbxcejf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Self- Integration and Agent Compatibility | Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}
+Semi-Automatic Integration of Little Languages | Christopher Landauer {Christopher Landauer Dblpdcxbef}
+The Development of Play and Self* Systems | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+Self-Adaptive Large Language Model (LLM)-Based Multiagent Systems | Nathalia Moraes do Nascimento {Nathalia Moraes do Nascimento Dblpbhfxfche}; Paulo S. C. Alencar {Paulo S. C. Alencar Dblpaxpauloscalencar}; Donald D. Cowan {Donald D. Cowan Dblpcxdonalddcowan}
+@panel How Hard Can It Be - Very! Having self-aware systems correct their models | Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}; Christopher Landauer {Christopher Landauer Dblpdcxbef}; Sebastian Götz {Sebastian Götz Dblpifxibje}
+@session Social aspects of SISSY systems | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+@session Runtime analysis and modelling of SISSY systems | Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+@session Agent interaction and communication | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}

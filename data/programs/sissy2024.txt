@@ -1,0 +1,14 @@
+# SISSY 2024 (11th SISSY), held with ACSOS (ICAC) 2024
+# source: dblp (conf/acsos); https://sissy.telecom-paristech.fr/program.htm (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+The Idea of Optimization for Self-Improving Systems | Aishwaryaprajna {Aishwaryaprajna Dblpceexejjh}; Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Christopher Landauer {Christopher Landauer Dblpdcxbef}
+Steering Towards Maritime Safety with True Motion Predictions Ensemble | Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}; Tom Beyer {Tom Beyer Dblpdgfxcgbh}; Shang Gao {Shang Gao Dblpcixedf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Self-Aware Control for Autonomous Underwater Vehicles | Jens Decke {Jens Decke Dblpddfxigje}; Florian Gerland {Florian Gerland Dblpdjcxgfeg}; Thomas Schomberg {Thomas Schomberg Dblpdjcxgfbb}; Olaf Wünsch {Olaf Wünsch Dblpdegxebed}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}
+An Agent-Based Model of Directional Multi-Herds | Denys Grushchak {Denys Grushchak Dblpdjcxgebh}; Jenna Kline {Jenna Kline Dblpdgcxjebd}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Nicolas Farabegoli {Nicolas Farabegoli Dblpdibxfdae}
+Integrating Objective Functions in Self-Modeling Systems | Christopher Landauer {Christopher Landauer Dblpdcxbef}
+Multi-Paradigm Integration for the BDI Resurgence | Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Martina Baiardi {Martina Baiardi Dblpdfgxefif}; Samuele Burattini {Samuele Burattini Dblpdehxhfhi}; Giovanni Ciatto {Giovanni Ciatto Dblpcacxagih}
+Towards Adaptive Trajectories for Mixed Autonomous and Human-Operated Ships | Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+A Roadmap for Causality Research in Complex Adaptive Systems | Samuel Reyd {Samuel Reyd Dblpddexaiic}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Jean-Louis Dessalles {Jean-Louis Dessalles Dblpbgxdide}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+Towards a Hybrid Architecture for Self-Adaptive and Self-Organizing Systems | Pia Schweizer {Pia Schweizer Dblpdjcxgfdb}; Jonas Lange {Jonas Lange Dblpdhcxdceh}; Elia Henrichs {Elia Henrichs Dblpdahxegch}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}
+@panel SISSY Challenges for Socio-Technical Systems | Asimina Mertzani {Asimina Mertzani Dblpdccxhijh}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}

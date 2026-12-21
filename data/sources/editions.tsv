@@ -1,0 +1,15 @@
+# One row per edition of SISSY. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2014	1	saso	September 8-12, 2014	London, United Kingdom	https://ieeexplore.ieee.org/xpl/conhome/7055964/proceeding
+2	2015	2	icac	July 7-10, 2015	Grenoble, France	https://ieeexplore.ieee.org/xpl/conhome/7264388/proceeding
+3	2016	3	icac	July 19, 2016	Würzburg, Germany	https://ieeexplore.ieee.org/xpl/conhome/7572801/proceeding
+4	2017	4	saso	September 18-22, 2017	Tucson, AZ, USA	https://ieeexplore.ieee.org/xpl/conhome/8063634/proceeding
+5	2018	5	icac	September 3-7, 2018	Trento, Italy	https://ieeexplore.ieee.org/xpl/conhome/8598461/proceeding
+6	2019	6	icac	June 16-20, 2019	Umeå, Sweden	https://ieeexplore.ieee.org/xpl/conhome/8785421/proceeding
+7	2020	7	icac	August 17-21, 2020	online (planned in Washington, DC, USA)	https://ieeexplore.ieee.org/xpl/conhome/9190002/proceeding
+8	2021	8	icac	September 27 - October 1, 2021	online (planned in Washington, DC, USA)	https://doi.org/10.1109/ACSOS-C52956.2021
+9	2022	9	icac	September 19-23, 2022	online	https://doi.org/10.1109/ACSOS-C56246.2022
+10	2023	10	icac	September 25-29, 2023	Toronto, Canada	https://doi.org/10.1109/ACSOS-C58168.2023
+11	2024	11	icac	September 16-20, 2024	Aarhus, Denmark	https://doi.org/10.1109/ACSOS-C63493.2024
+12	2025	12	icac	September 29 - October 3, 2025	Tokyo, Japan	https://doi.org/10.1109/ACSOS-C66519.2025
+13	2026	13	icac	September 7-11, 2026	Cesena, Italy	https://doi.org/10.1109/ACSOS-C70952.2026

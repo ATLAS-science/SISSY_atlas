@@ -1,0 +1,16 @@
+# SISSY 2025 (12th SISSY), held with ACSOS (ICAC) 2025
+# source: dblp (conf/acsos) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Intelligent Value-Co-Creation for Cross-Domain and Cross-Perspective Data Fusion in Socio-Technical Systems: Challenges and Future Research Avenues | Sarah Oeste-Reiss {Sarah Oeste-Reiss Dblphaxbbdce}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Self-Evaluation can Help Agents Meet Social Expectations | Parisa Salmani {Parisa Salmani Dblpdiixhcgj}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+CoMPass: A Roadmap to Collaborative Perception and Autonomy in Maritime Systems | Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}; Martina Baiardi {Martina Baiardi Dblpdfgxefif}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+The Underpinnings for Cooperation: Going from Integrated to Cooperating | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}; David W. King {David W. King Dblpcbcxfgbd}; Christopher Landauer {Christopher Landauer Dblpdcxbef}
+Science Beyond Quantification? Integrating Objective and Subjective Views in Unpredictable Worlds | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Marc Delepouve {Marc Delepouve Dblpecaxjhhi}; Emmanuel Ferrand {Emmanuel Ferrand Dblpbhxfgjf}
+Towards Self-Adaptive Monitoring of Storage Environments with Distributed Sensor Systems | Elia Henrichs {Elia Henrichs Dblpdahxegch}; Florian Stoll {Florian Stoll Dblpecaxjfih}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}
+Revisiting Artificial Brains | David W. King {David W. King Dblpcbcxfgbd}
+Complexity Magnifiers Simplify Environment Models | Christopher Landauer {Christopher Landauer Dblpdcxbef}
+A Hybrid Architecture for an Autonomous Maritime Water-Taxi Fleet | Jonas Lange {Jonas Lange Dblpdhcxdceh}; Pia Schweizer {Pia Schweizer Dblpdjcxgfdb}; Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Multi-Perspective Explanations for Multi-Agent Systems | Nathan Lloyd {Nathan Lloyd Dblpdgfxchad}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+Think Before You Act: Popperian Expectations for Adaptive Agents | John R. E. Mills {John R. E. Mills Dblpecaxijih}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+Adding Biologically-Inspired Design Approaches to Engineered Systems | Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}; Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Christopher Landauer {Christopher Landauer Dblpdcxbef}

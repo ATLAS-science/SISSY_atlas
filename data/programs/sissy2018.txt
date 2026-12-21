@@ -1,0 +1,17 @@
+# SISSY 2018 (5th SISSY), held with ACSOS (ICAC) 2018
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Self-Improving System Integration - Status and Challenges after Five Years of SISSY | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Jean Botev {Jean Botev Dblpfdxdcjf}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Christopher Landauer {Christopher Landauer Dblpdcxbef}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}; Anthony Stein {Anthony Stein Dblpbegxficf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Rolf P. Würtz {Rolf P. Würtz Dblpijxedgd}
+Hierarchical Self-Awareness and Authority for Scalable Self-Integrating Systems | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Barry Porter {Barry Porter Dblpfjxebga}; Roberto Rodrigues Filho {Roberto Rodrigues Filho Dblpbghxiaad}; Evangelos Pournaras {Evangelos Pournaras Dblpdcxdhff}
+Security Issues in Self-Improving System Integration - Challenges and Solution Strategies | Henner Heck {Henner Heck Dblpbiaxfijg}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+SATISFy: Towards a Self-Learning Analyzer for Time Series Forecasting in Self-Improving Systems | Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}; Martin Pfannemüller {Martin Pfannemüller Dblpbigxbbfb}; Jean Kaddour {Jean Kaddour Dblpcdcxjfjc}; Christian Becker {Christian Becker Dblpbxchristianbecker}
+Coopetitive Soft Gating Ensemble | Jens Schreiber {Jens Schreiber Dblpccdxeegc}; Maarten Bieshaar {Maarten Bieshaar Dblpcbexdcef}; Andre Gensler {Andre Gensler Dblpbecxhaff}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Stephan Deist {Stephan Deist Dblpccdxefig}
+Aspects of Measuring and Evaluating the Integration Status of a (Sub-)System at Runtime | Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}
+A Concept for Proactive Knowledge Construction in Self-Learning Autonomous Systems | Anthony Stein {Anthony Stein Dblpbegxficf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Adaptive Coordination to Complete Mission Goals | Sharmin Jahan {Sharmin Jahan Dblpcahxdefa}; Charles Walter {Charles Walter Dblpbjbxdhdd}; Sarra M. Alqahtani {Sarra M. Alqahtani Dblpbdjxhihi}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
+Using Game Theory to Manage Self-Aware Unmanned Aerial Systems | Venkata Mandadapu {Venkata Mandadapu Dblpccaxhhjh}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+Outriggers and Training Wheels for Cooperating Systems | Christopher Landauer {Christopher Landauer Dblpdcxbef}
+What Reasonable Guarantees Can We Make for a SISSY System | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+Improving Security and Interoperability of Interwoven Systems through Rigorous Selective Encapsulation of Critical Physical Resources | Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}
+Levels of Networked Self-Awareness | Lukas Esterle {Lukas Esterle Dblpbjxbadch}; John N. A. Brown {John N. A. Brown Dblpbbjxadbi}

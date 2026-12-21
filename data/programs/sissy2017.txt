@@ -1,0 +1,14 @@
+# SISSY 2017 (4th SISSY), held with SASO 2017
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Learning to Learn: Dynamic Runtime Exploitation of Various Knowledge Sources and Machine Learning Paradigms | Adrian Calma {Adrian Calma Dblpbfcxhhfh}; Daniel Kottke {Daniel Kottke Dblpbfaxgaec}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Integration by Negotiated Behavior Restrictions | Christopher Landauer {Christopher Landauer Dblpdcxbef}; Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+Adapting Compliance of Security Requirements in Multi-Tenant Applications | Sarra M. Alqahtani {Sarra M. Alqahtani Dblpbdjxhihi}; Xinchi He {Xinchi He Dblpbjgxccjc}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
+Managing a Posteriori Federations | Craig A. Lee {Craig A. Lee Dblpijxcche}
+Cue Integration by Similarity Rank List Coding - Application to Invariant Object Recognition | Raul Grieben {Raul Grieben Dblpcahxdfej}; Rolf P. Würtz {Rolf P. Würtz Dblpijxedgd}
+System Discovery through Neocortical Architectures and Experimental Play | Jacob S. Everist {Jacob S. Everist Dblpcahxdfai}
+Ensuring Appropriate Use of Computational Resources in Interwoven Systems | Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}
+Models and Methods for a High Autonomy, Self-Improving Surgical Training System | Jerzy W. Rozenblit {Jerzy W. Rozenblit Dblpdgxcbej}
+The SISSY Challenge: Expected and Unexpected Integration | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+Self-Integrating and Self-Improving Systems Must Be Socially Sensitive | Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
