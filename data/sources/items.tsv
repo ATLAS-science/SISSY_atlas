@@ -1,0 +1,162 @@
+# One row per programme item of SISSY. Read by tools/import_items.py. edition: the year.
+edition	kind	title	people	source
+2014	paper	Interwoven Systems: Self-Improving Systems Integration	Kirstie L. Bellman#85/6095;Sven Tomforde#58/3801;Rolf P. Würtz#89/4363	dblp:conf/saso/BellmanTW14a
+2014	paper	Self-Adapting Multi-sensor Systems: A Concept for Self-Improvement and Self-Healing Techniques	Martin Jänicke#52/8137;Bernhard Sick#21/4593;Paul Lukowicz#l/PaulLukowicz;David Bannach#53/6669	dblp:conf/saso/JanickeSLB14
+2014	paper	An Analysis of Decision-Making Techniques in Dynamic, Self-Adaptive Systems	Pawel M. Idziak#95/5252;Siobhán Clarke#c/SClarke	dblp:conf/saso/IdziakC14
+2014	paper	Process Planning and Self-Improvement in Cyber-Physical Systems	Christopher Landauer#32/145;Kirstie L. Bellman#85/6095	dblp:conf/saso/LandauerB14
+2014	paper	"""Know Thyself"" - Computational Self-Reflection in Intelligent Technical Systems"	Sven Tomforde#58/3801;Jörg Hähner#49/4583;Sebastian von Mammen#46/1264;Christian Gruhl#160/0962;Bernhard Sick#21/4593;Kurt Geihs#g/KurtGeihs	dblp:conf/saso/TomfordeHMGSG14
+2014	paper	A Simulator to Validate the Concept of Artificial DNA for Self-Building Embedded Systems	Uwe Brinkschulte#05/3396;Mathias Pacher#74/5633;Benjamin Betting#65/11337	dblp:conf/saso/BrinkschultePB14
+2014	paper	Self-Integration for Virtualization of Embedded Many-Core Systems	Stefan Wildermann#24/5422;Jürgen Teich#t/JurgenTeich	dblp:conf/saso/WildermannT14
+2014	paper	Robust Self-Monitoring in Trusted Desktop Grids for Self-Configuration at Runtime	Jan Kantert#141/6046;Sarah Edenhofer#126/1003;Sven Tomforde#58/3801;Jörg Hähner#49/4583;Christian Müller-Schloer#35/873	dblp:conf/saso/KantertETHM14
+2014	paper	Advanced Attacks to Trusted Communities in Multi-agent Systems	Jan Kantert#141/6046;Lukas Klejnowski#17/7923;Sven Tomforde#58/3801;Jörg Hähner#49/4583;Christian Müller-Schloer#35/873	dblp:conf/saso/KantertKTHM14
+2015	paper	An Accusation-Based Strategy to Handle Undesirable Behaviour in Multi-agent Systems	Sarah Edenhofer#126/1003;Christopher Stifter#168/2823;Uwe Jänen#25/7924;Jan Kantert#141/6046;Sven Tomforde#58/3801;Jörg Hähner#49/4583;Christian Müller-Schloer#35/873	dblp:conf/icac/EdenhoferSJKTHM15
+2015	paper	Early Work on the Brain Patch, a Reflective Service for System of Systems Integration	Kirstie L. Bellman#85/6095;Christopher A. Landauer#32/145	dblp:conf/icac/BellmanL15
+2015	paper	Reflecting on Planning Models: A Challenge for Self-Modeling Systems	Jeremy Frank#32/67	dblp:conf/icac/Frank15
+2015	paper	Learning a Dynamic Re-combination Strategy of Forecast Techniques at Runtime	Matthias Sommer#128/9425;Sven Tomforde#58/3801;Jörg Hähner#49/4583	dblp:conf/icac/SommerTH15
+2015	paper	Distributed Rendering in an Open Self-Organised Trusted Desktop Grid	Jan Kantert#141/6046;Henning Spiegelberg#143/6209;Sven Tomforde#58/3801;Jörg Hähner#49/4583;Christian Müller-Schloer#35/873	dblp:conf/icac/KantertSTHM15
+2015	paper	Designing Cooperating Self-Improving Systems	Christopher Landauer#32/145;Kirstie L. Bellman#85/6095	dblp:conf/icac/LandauerB15
+2015	paper	Structure and Governance of Communities for the Digital Society	Jeremy V. Pitt#p/JeremyVPitt;Ada Diaconescu#75/1461	dblp:conf/icac/PittD15
+2015	paper	System of Systems Integration Also Includes Hardware Integration: A Small Demonstration of Providing Some Reflection Processes for HW	Phyllis R. Nelson#83/3603;Christopher Landauer#32/145;Kirstie L. Bellman#85/6095;Shotaro Goto#165/9715;Jesse Taylor#134/7462	dblp:conf/icac/NelsonLBGT15
+2016	keynote	Goal-oriented Holonic Architectures for Complex Socio-technical Systems	Ada Diaconescu#75/1461	https://www.informatik.uni-augsburg.de/de/lehrstuehle/oc/Veranstaltungen/SISSY16/
+2016	paper	An Organic Computing Perspective on Self-Improving System Interweaving at Runtime	Sven Tomforde#58/3801;Stefan Rudolph#35/10781;Kirstie L. Bellman#85/6095;Rolf P. Würtz#89/4363	dblp:conf/icac/TomfordeRBW16
+2016	paper	Towards Self-Improving Activity Recognition Systems Based on Probabilistic, Generative Models	Martin Jänicke#52/8137;Sven Tomforde#58/3801;Bernhard Sick#21/4593	dblp:conf/icac/JanickeTS16
+2016	paper	Towards Dynamic Epistemic Learning of Actions for Self-Improving Agents and Multi-agent Systems	Shuai Wang#42/1503-14	dblp:conf/icac/Wang16
+2016	paper	Predictive Load Balancing in Cloud Computing Environments Based on Ensemble Forecasting	Matthias Sommer#128/9425;Michael Klink#186/1220;Sven Tomforde#58/3801;Jörg Hähner#49/4583	dblp:conf/icac/SommerKTH16
+2016	paper	Comparison of Approaches for Self-Improvement in Self-Adaptive Systems	Christian Krupitzer#130/9715;Felix Maximilian Roth#156/5780;Martin Pfannemüller#186/1151;Christian Becker#b/ChristianBecker	dblp:conf/icac/KrupitzerRPB16
+2016	paper	Lifelong Learning and Collaboration of Smart Technical Systems in Open-Ended Environments - Opportunistic Collaborative Interactive Learning	Gernot Bahle#59/8816;Adrian Calma#152/7757;Jan Marco Leimeister#74/2619;Paul Lukowicz#l/PaulLukowicz;Sarah Oeste-Reiss#70/11324;Tobias Reitmaier#59/8462;Albrecht Schmidt#s/AlbrechtSchmidt1;Bernhard Sick#21/4593;Gerd Stumme#s/GerdStumme;Katharina Anna Zweig#l/KatharinaAnnaLehmann	dblp:conf/icac/BahleCLLOR0SSZ16
+2016	paper	Improving Reliability and Reducing Overhead in Low-Power Sensor Networks Using Trust and Forgiveness	Jan Kantert#141/6046;Sven Tomforde#58/3801;Georg von Zengen#02/10076;Susanne Weber#144/5255;Lars C. Wolf#w/LarsCWolf;Christian Müller-Schloer#35/873	dblp:conf/icac/KantertTZWWM16
+2016	paper	Model-Based Cooperative System Engineering and Integration	Christopher Landauer#32/145;Kirstie L. Bellman#85/6095	dblp:conf/icac/LandauerB16
+2017	paper	Learning to Learn: Dynamic Runtime Exploitation of Various Knowledge Sources and Machine Learning Paradigms	Adrian Calma#152/7757;Daniel Kottke#150/6042;Bernhard Sick#21/4593;Sven Tomforde#58/3801	dblp:conf/saso/CalmaKST17
+2017	paper	Integration by Negotiated Behavior Restrictions	Christopher Landauer#32/145;Kirstie L. Bellman#85/6095	dblp:conf/saso/LandauerB17
+2017	paper	Adapting Compliance of Security Requirements in Multi-Tenant Applications	Sarra M. Alqahtani#139/7878;Xinchi He#196/2292;Rose F. Gamble#25/2193	dblp:conf/saso/AlqahtaniHG17
+2017	paper	Managing a Posteriori Federations	Craig A. Lee#89/2274	dblp:conf/saso/Lee17
+2017	paper	Cue Integration by Similarity Rank List Coding - Application to Invariant Object Recognition	Raul Grieben#207/3549;Rolf P. Würtz#89/4363	dblp:conf/saso/GriebenW17
+2017	paper	System Discovery through Neocortical Architectures and Experimental Play	Jacob S. Everist#207/3508	dblp:conf/saso/Everist17
+2017	paper	Ensuring Appropriate Use of Computational Resources in Interwoven Systems	Phyllis R. Nelson#83/3603	dblp:conf/saso/Nelson17
+2017	paper	Models and Methods for a High Autonomy, Self-Improving Surgical Training System	Jerzy W. Rozenblit#36/2149	dblp:conf/saso/Rozenblit17
+2017	paper	The SISSY Challenge: Expected and Unexpected Integration	Kirstie L. Bellman#85/6095	dblp:conf/saso/Bellman17
+2017	paper	Self-Integrating and Self-Improving Systems Must Be Socially Sensitive	Peter R. Lewis#24/4480	dblp:conf/saso/Lewis17
+2018	paper	Self-Improving System Integration - Status and Challenges after Five Years of SISSY	Kirstie L. Bellman#85/6095;Jean Botev#53/3295;Ada Diaconescu#75/1461;Lukas Esterle#19/10327;Christian Gruhl#160/0962;Christopher Landauer#32/145;Peter R. Lewis#24/4480;Anthony Stein#146/5825;Sven Tomforde#58/3801;Rolf P. Würtz#89/4363	dblp:conf/saso/BellmanBDEGLLST18
+2018	paper	Hierarchical Self-Awareness and Authority for Scalable Self-Integrating Systems	Ada Diaconescu#75/1461;Barry Porter#59/4160;Roberto Rodrigues Filho#167/8003;Evangelos Pournaras#32/3755	dblp:conf/saso/DiaconescuPRP18
+2018	paper	Security Issues in Self-Improving System Integration - Challenges and Solution Strategies	Henner Heck#180/5896;Bernhard Sick#21/4593;Sven Tomforde#58/3801	dblp:conf/saso/HeckST18
+2018	paper	SATISFy: Towards a Self-Learning Analyzer for Time Series Forecasting in Self-Improving Systems	Christian Krupitzer#130/9715;Martin Pfannemüller#186/1151;Jean Kaddour#232/9592;Christian Becker#b/ChristianBecker	dblp:conf/saso/KrupitzerPKB18
+2018	paper	Coopetitive Soft Gating Ensemble	Jens Schreiber#223/4462;Maarten Bieshaar#214/3245;Andre Gensler#142/7055;Bernhard Sick#21/4593;Stephan Deist#223/4586	dblp:conf/saso/SchreiberBGSD18
+2018	paper	Aspects of Measuring and Evaluating the Integration Status of a (Sub-)System at Runtime	Christian Gruhl#160/0962;Sven Tomforde#58/3801;Bernhard Sick#21/4593	dblp:conf/saso/GruhlTS18
+2018	paper	A Concept for Proactive Knowledge Construction in Self-Learning Autonomous Systems	Anthony Stein#146/5825;Sven Tomforde#58/3801;Ada Diaconescu#75/1461;Jörg Hähner#49/4583;Christian Müller-Schloer#35/873	dblp:conf/saso/SteinTDHM18
+2018	paper	Adaptive Coordination to Complete Mission Goals	Sharmin Jahan#207/3450;Charles Walter#191/3733;Sarra M. Alqahtani#139/7878;Rose F. Gamble#25/2193	dblp:conf/saso/JahanWAG18
+2018	paper	Using Game Theory to Manage Self-Aware Unmanned Aerial Systems	Venkata Mandadapu#220/7797;Christopher Stewart#99/1798	dblp:conf/saso/MandadapuS18
+2018	paper	Outriggers and Training Wheels for Cooperating Systems	Christopher Landauer#32/145	dblp:conf/saso/Landauer18
+2018	paper	What Reasonable Guarantees Can We Make for a SISSY System	Kirstie L. Bellman#85/6095	dblp:conf/saso/Bellman18
+2018	paper	Improving Security and Interoperability of Interwoven Systems through Rigorous Selective Encapsulation of Critical Physical Resources	Phyllis R. Nelson#83/3603	dblp:conf/saso/Nelson18
+2018	paper	Levels of Networked Self-Awareness	Lukas Esterle#19/10327;John N. A. Brown#119/0318	dblp:conf/saso/EsterleB18
+2019	paper	Self-Improving System Integration - On a Definition and Characteristics of the Challenge	Kirstie L. Bellman#85/6095;Christian Gruhl#160/0962;Christopher Landauer#32/145;Sven Tomforde#58/3801	dblp:conf/saso/BellmanGLT19
+2019	paper	Code Synthesis in Self-Improving Software Systems	Roberto Rodrigues Filho#167/8003;Alexander Wild#131/3329;Barry Porter#59/4160	dblp:conf/saso/FilhoWP19
+2019	paper	Emerging Self-Integration through Coordination of Autonomous Adaptive Systems	Veronika Lesch#217/7212;Christian Krupitzer#130/9715;Sven Tomforde#58/3801	dblp:conf/saso/LeschKT19
+2019	paper	"Degrees of Intimacy in SiSSy Systems ""How to Join a Team"""	Christopher Landauer#32/145	dblp:conf/saso/Landauer19
+2019	paper	Towards History-Aware Self-Adaptation with Explanation Capabilities	Antonio García-Domínguez#67/3580;Nelly Bencomo#96/6687;Juan Marcelo Parra-Ullauri#246/9525;Luis Hernán García Paucar#166/2483	dblp:conf/saso/Garcia-Dominguez19
+2019	paper	Strategies for Helping SISSY Systems Deal with Knowledge Gaps and Unknowns	Kirstie L. Bellman#85/6095	dblp:conf/saso/Bellman19
+2019	paper	"""When you Believe in Things that you don't Understand"": the Effect of Cross-Generational Habits on Self-Improving System Integration"	Chloe M. Barnes#246/3246;Lukas Esterle#19/10327;John N. A. Brown#119/0318	dblp:conf/saso/BarnesEB19
+2019	paper	Transfer Learning is a Crucial Capability of Intelligent Systems Self-Integrating at Runtime	Anthony Stein#146/5825;Sven Tomforde#58/3801	dblp:conf/saso/SteinT19
+2019	paper	Crossing the Adaptation Boundaries of Distinct Testbeds	Charles Walter#191/3733;Rose F. Gamble#25/2193	dblp:conf/saso/WalterG19
+2019	paper	Test Beds for Component Integration in Energy Systems	Birger Becker#95/7979;Sebastian Kochanneck#168/2818;Hartmut Schmeck#s/HartmutSchmeck	dblp:conf/saso/BeckerKS19
+2019	paper	CARS: A Wrappings-Based Test Bed for Self* Cyber-Physical Systems and Their Integration	Phyllis R. Nelson#83/3603	dblp:conf/saso/Nelson19
+2019	paper	Integration of Pervasive Platforms with iCasa	Philippe Lalanda#34/4501;Ada Diaconescu#75/1461	dblp:conf/saso/LalandaD19
+2019	paper	CHARIOT - Towards a Continuous High-Level Adaptive Runtime Integration Testbed	Chloe M. Barnes#246/3246;Kirstie L. Bellman#85/6095;Jean Botev#53/3295;Ada Diaconescu#75/1461;Lukas Esterle#19/10327;Christian Gruhl#160/0962;Christopher Landauer#32/145;Peter R. Lewis#24/4480;Phyllis R. Nelson#83/3603;Anthony Stein#146/5825;Christopher Stewart#99/1798;Sven Tomforde#58/3801	dblp:conf/saso/BarnesBBDEGLLNS19
+2019	panel	SISSY Systems Testbeds	Rose F. Gamble#25/2193;Hartmut Schmeck#s/HartmutSchmeck;Phyllis R. Nelson#83/3603;Christopher Stewart#99/1798;Ada Diaconescu#75/1461	https://sissy.telecom-paristech.fr/2019/program.htm
+2020	paper	Fairness, Performance, and Robustness: Is There a CAP Theorem for Self-adaptive and Self-organising Systems?	Sven Tomforde#58/3801;Christian Gruhl#160/0962	dblp:conf/acsos/TomfordeG20
+2020	paper	Self-Integration in Mediated-Reality Systems: a Socio-Technical Perspective	Jean Botev#53/3295	dblp:conf/acsos/Botev20
+2020	paper	The Competence Awareness Window: Knowing what I can and cannot do	Lukas Esterle#19/10327;John N. A. Brown#119/0318	dblp:conf/acsos/EsterleB20
+2020	paper	Normal-Wishart Clustering for Novelty Detection	Christian Gruhl#160/0962;Jörn Schmeißing#232/4671;Sven Tomforde#58/3801;Bernhard Sick#21/4593	dblp:conf/acsos/GruhlSTS20
+2020	paper	2020 Hindsight: Systems Need to Determine Whether or Not They Did Their Best	Kirstie L. Bellman#85/6095	dblp:conf/acsos/Bellman20
+2020	paper	Opportunistic Meta-Learning: A Case Study for Quality Assurance in Industry 4.0 Environments	Simon Reichhuber#252/8850;Sven Tomforde#58/3801	dblp:conf/acsos/ReichhuberT20
+2020	paper	I'm already optimal: the Dunning-Kruger Effect, Sociogenesis, and Self-Integration	John N. A. Brown#119/0318;Lukas Esterle#19/10327	dblp:conf/acsos/BrownE20
+2020	paper	A Cognitive Control System for Managing Runtime Uncertainty in Self-Integrating Autonomic Systems	Marius Pol#168/2774;Ada Diaconescu#75/1461	dblp:conf/acsos/PolD20
+2020	paper	Situational Trust in Self-aware Collaborating Systems	Alessandro Vittorio Papadopoulos#92/9596;Lukas Esterle#19/10327	dblp:conf/acsos/PapadopoulosE20
+2020	paper	Toward a Negotiation Framework for Self-Integration	Ian Riley#193/1050;Sharmin Jahan#207/3450;Rose F. Gamble#25/2193	dblp:conf/acsos/RileyJG20
+2020	paper	Teaming With Self-Integrating Systems	Christopher Landauer#32/145	dblp:conf/acsos/Landauer20
+2020	paper	Predictive Autonomous Runtime Modeling for Interwoven Systems	Phyllis R. Nelson#83/3603	dblp:conf/acsos/Nelson20
+2020	paper	A Decentralized Approach to Explanatory Artificial Intelligence for Autonomic Systems	Étienne Houzé#277/0306;Ada Diaconescu#75/1461;Jean-Louis Dessalles#16/3834;David Menga#79/6605;Mathieu Schumann#189/5487	dblp:conf/acsos/HouzeDDMS20
+2020	panel	What can I do? What did I do? A SISSY system perspective	Kirstie L. Bellman#85/6095;Lukas Esterle#19/10327;John N. A. Brown#119/0318;Sven Tomforde#58/3801;Christian Gruhl#160/0962	https://sissy.telecom-paristech.fr/2020/program.htm
+2020	panel	Human inspirations for SISSY systems	John N. A. Brown#119/0318;Lukas Esterle#19/10327;Jean Botev#53/3295;Phyllis R. Nelson#83/3603;Alessandro Vittorio Papadopoulos#92/9596	https://sissy.telecom-paristech.fr/2020/program.htm
+2020	panel	Teaming with the Unexpected	Christopher Landauer#32/145;Ian Riley#193/1050;Sharmin Jahan#207/3450;Rose F. Gamble#25/2193;Simon Reichhuber#252/8850;Sven Tomforde#58/3801	https://sissy.telecom-paristech.fr/2020/program.htm
+2020	panel	Detecting and Dealing with the Unexpected	Christian Gruhl#160/0962;Sven Tomforde#58/3801;Bernhard Sick#21/4593;Jörn Schmeißing#232/4671;Étienne Houzé#277/0306;Ada Diaconescu#75/1461;Jean-Louis Dessalles#16/3834;David Menga#79/6605;Mathieu Schumann#189/5487;Marius Pol#168/2774	https://sissy.telecom-paristech.fr/2020/program.htm
+2021	paper	AI - Based On The Fly Design of Experiments in Physics and Engineering	Kristina Dingel#287/6976;Alexander Liehr#307/4614;M. Vogel#85/3572;Sebastian Degener#19/11161;David Meier#52/1355;Thoralf Niendorf#180/9856;Arno Ehresmann#189/1584;Bernhard Sick#21/4593	dblp:conf/acsos/DingelLVDMNES21
+2021	paper	An Information-oriented View of Multi-Scale Systems	Ada Diaconescu#75/1461;Louisa Jane Di Felice#246/3220;Patricia Mellodge#131/6123	dblp:conf/acsos/DiaconescuFM21
+2021	paper	Augmented Collective Digital Twins for Self-Organising Cyber-Physical Systems	Roberto Casadei#183/5159;Andrea Placuzzi#282/2437;Mirko Viroli#v/MirkoViroli;Danny Weyns#w/DannyWeyns	dblp:conf/acsos/CasadeiPVW21
+2021	paper	Digital Shadows in Self-Improving System Integration: A Concept U sing Generative Modelling	Ghassan Al-Falouji#264/6345;Christian Gruhl#160/0962;Sven Tomforde#58/3801	dblp:conf/acsos/Al-FaloujiGT21
+2021	paper	Digital twins for collaboration and self-integration	Lukas Esterle#19/10327;Cláudio Gomes#96/7136;Mirgita Frasheri#199/9453;Henrik Ejersbo#296/3830;Sven Tomforde#58/3801;Peter Gorm Larsen#40/6670	dblp:conf/acsos/EsterleGFETL21
+2021	paper	Learn to Sense vs. Sense to Learn: A System Self-Integration Approach	Davide Andrea Guastella#176/2939;Evangelos Pournaras#32/3755	dblp:conf/acsos/GuastellaP21
+2021	paper	Modeling and Integration for Complex Systems	Christopher Landauer#32/145	dblp:conf/acsos/Landauer21
+2021	paper	Multi - Level Online Learning and Reasoning for Self-Integrating Systems	Marius Pol#168/2774;Ada Diaconescu#75/1461	dblp:conf/acsos/PolD21
+2021	paper	OHODIN - Online Anomaly Detection for Data Streams	Christian Gruhl#160/0962;Sven Tomforde#58/3801	dblp:conf/acsos/GruhlT21
+2021	paper	Six Software Engineering Principles for Smarter Cyber-Physical Systems	Danny Weyns#w/DannyWeyns;Tomás Bures#38/1502;Radu Calinescu#15/2194;Barnaby Craggs#144/5293;John S. Fitzgerald#07/1536;David Garlan#01/2201;Bashar Nuseibeh#26/1319;Liliana Pasquale#75/2365;Awais Rashid#26/3330;Ivan Ruchkin#117/3465;Bradley R. Schmerl#15/3453	dblp:conf/acsos/WeynsBCCFGNPRRS21
+2021	paper	The Problem with Real-World Novelty Detection - Issues in Multivariate Probabilistic Models	Christian Gruhl#160/0962;Abdul Hannan#149/2615;Zhixin Huang#71/10175;Chandana Nivarthi#315/8846;Stephan Vogt#195/1448	dblp:conf/acsos/GruhlHHNV21
+2021	paper	Towards a Method for Characterizing and Improving Integration among Different Systems	Kirstie L. Bellman#85/6095	dblp:conf/acsos/Bellman21
+2021	paper	Towards a Plug-In Architecture to Enable Self-Adaptation through Middleware	Sharmin Jahan#207/3450;Ian Riley#193/1050;Alonzo Sabino#307/4744;Rose F. Gamble#25/2193	dblp:conf/acsos/JahanRSG21
+2021	paper	Verification and Uncertainties in Self-integrating System	Lukas Esterle#19/10327;Barry Porter#59/4160;Jim Woodcock#w/JWoodcock	dblp:conf/acsos/EsterlePW21
+2021	session	Session 1	Ada Diaconescu#75/1461	https://sissy.telecom-paristech.fr/2021/program.htm
+2021	session	Session 2	Kirstie L. Bellman#85/6095	https://sissy.telecom-paristech.fr/2021/program.htm
+2021	session	Session 3	Lukas Esterle#19/10327	https://sissy.telecom-paristech.fr/2021/program.htm
+2021	session	Session 4	Sven Tomforde#58/3801	https://sissy.telecom-paristech.fr/2021/program.htm
+2022	paper	Self-modeling - a practical example of why it's hard	Phyllis R. Nelson#83/3603;Kirstie L. Bellman#85/6095;Christopher Landauer#32/145	dblp:conf/acsos/NelsonBL22
+2022	paper	Towards Modular Digital Twins of Robot Systems	Daniella Tola#284/8054;Till Böttjer#332/8019;Peter Gorm Larsen#40/6670;Lukas Esterle#19/10327	dblp:conf/acsos/TolaBLE22
+2022	paper	Identifying Adaptation Changes in Collections of Self-Adaptive Systems	Martin Goller#263/3309;Sven Tomforde#58/3801	dblp:conf/acsos/GollerT22
+2022	paper	A Heuristic for an Online Applicability of Anomaly Detection Techniques	Ghassan Al-Falouji#264/6345;Christian Gruhl#160/0962;Torben Neumann#332/8209;Sven Tomforde#58/3801	dblp:conf/acsos/Al-FaloujiGNT22
+2022	paper	Using Design Questions to Analyze System Adaptation Potential	Allen Marshall#173/1511;Ian Riley#193/1050;Logan Quirk#332/7958;Rose F. Gamble#25/2193	dblp:conf/acsos/MarshallRQG22
+2022	paper	Lensing: It is All About Perspective	Ada Diaconescu#75/1461;David King#79/1849;Kirstie L. Bellman#85/6095;Christopher Landauer#32/145;Phyllis R. Nelson#83/3603	dblp:conf/acsos/DiaconescuKBLN22
+2022	paper	Self-Aware Microsystems	Christian Gruhl#160/0962;Sven Tomforde#58/3801;Bernhard Sick#21/4593	dblp:conf/acsos/GruhlTS22
+2022	session	Session 1	Ada Diaconescu#75/1461	https://sissy.telecom-paristech.fr/2022/program.htm
+2022	session	Session 2	Lukas Esterle#19/10327	https://sissy.telecom-paristech.fr/2022/program.htm
+2022	session	Session 4	Kirstie L. Bellman#85/6095	https://sissy.telecom-paristech.fr/2022/program.htm
+2023	paper	A Data-Driven Approach for Modeling Unknown Multi-Scale Systems	Marius Pol#168/2774;Ada Diaconescu#75/1461	dblp:conf/acsos/PolD23
+2023	paper	Abnormal Behaviour Detection of Self-Adaptive Agents in Traffic Environments	Martin Goller#263/3309;Ingo Thomsen#199/8487;Ghassan Al-Falouji#264/6345;Sven Tomforde#58/3801	dblp:conf/acsos/GollerTAT23
+2023	paper	Disjoint Lookups in Kademlia for Random IDs	Henner Heck#180/5896;Arno Wacker#29/2988	dblp:conf/acsos/HeckW23
+2023	paper	Engage-Envision-Enact: Self-Organised Governance for Self-Improving Socio-Technical Systems	Asimina Mertzani#322/7897;Matthew Scott#92/11010-4;Ciske Smit#360/7705;Jeremy Pitt#p/JeremyVPitt	dblp:conf/acsos/MertzaniSSP23
+2023	paper	From Social Robots to Autonomous Surface Vessels' Navigation	Ghassan Al-Falouji#264/6345;Tom Beyer#365/2617;Sven Tomforde#58/3801	dblp:conf/acsos/AlFaloujiBT23
+2023	paper	Self-Explanation as a Basis for Self-Integration - The Autonomous Passenger Ferry Scenario	Ghassan Al-Falouji#264/6345;Lukas Haschke#272/4333;Dirk Nowotka#91/2495;Sven Tomforde#58/3801	dblp:conf/acsos/AlFaloujiHNT23
+2023	paper	Self- Integration and Agent Compatibility	Christian Gruhl#160/0962;Bernhard Sick#21/4593	dblp:conf/acsos/GruhlS23
+2023	paper	Semi-Automatic Integration of Little Languages	Christopher Landauer#32/145	dblp:conf/acsos/Landauer23
+2023	paper	The Development of Play and Self* Systems	Kirstie L. Bellman#85/6095	dblp:conf/acsos/Bellman23
+2023	paper	Self-Adaptive Large Language Model (LLM)-Based Multiagent Systems	Nathalia Moraes do Nascimento#175/5274;Paulo S. C. Alencar#a/PauloSCAlencar;Donald D. Cowan#c/DonaldDCowan	dblp:conf/acsos/NascimentoAC23
+2023	panel	How Hard Can It Be - Very! Having self-aware systems correct their models	Phyllis R. Nelson#83/3603;Christopher Landauer#32/145;Sebastian Götz#85/8194	https://sissy.telecom-paristech.fr/2023/program.htm
+2023	session	Social aspects of SISSY systems	Ada Diaconescu#75/1461	https://sissy.telecom-paristech.fr/2023/program.htm
+2023	session	Runtime analysis and modelling of SISSY systems	Lukas Esterle#19/10327	https://sissy.telecom-paristech.fr/2023/program.htm
+2023	session	Agent interaction and communication	Kirstie L. Bellman#85/6095	https://sissy.telecom-paristech.fr/2023/program.htm
+2024	paper	The Idea of Optimization for Self-Improving Systems	Aishwaryaprajna#244/4997;Kirstie L. Bellman#85/6095;Christopher Landauer#32/145	dblp:conf/acsos/Aishwaryaprajna24
+2024	paper	Steering Towards Maritime Safety with True Motion Predictions Ensemble	Ghassan Al-Falouji#264/6345;Tom Beyer#365/2617;Shang Gao#28/435;Sven Tomforde#58/3801	dblp:conf/acsos/Al-FaloujiBGT24
+2024	paper	Self-Aware Control for Autonomous Underwater Vehicles	Jens Decke#335/8694;Florian Gerland#392/6546;Thomas Schomberg#392/6511;Olaf Wünsch#346/4143;Bernhard Sick#21/4593;Christian Gruhl#160/0962	dblp:conf/acsos/DeckeGSWSG24
+2024	paper	An Agent-Based Model of Directional Multi-Herds	Denys Grushchak#392/6417;Jenna Kline#362/9413;Danilo Pianini#35/9084;Nicolas Farabegoli#381/5304	dblp:conf/acsos/GrushchakKPF24
+2024	paper	Integrating Objective Functions in Self-Modeling Systems	Christopher Landauer#32/145	dblp:conf/acsos/Landauer24
+2024	paper	Multi-Paradigm Integration for the BDI Resurgence	Danilo Pianini#35/9084;Martina Baiardi#356/4585;Samuele Burattini#347/7578;Giovanni Ciatto#202/0687	dblp:conf/acsos/PianiniBBC24
+2024	paper	Towards Adaptive Trajectories for Mixed Autonomous and Human-Operated Ships	Danilo Pianini#35/9084;Sven Tomforde#58/3801	dblp:conf/acsos/PianiniT24
+2024	paper	A Roadmap for Causality Research in Complex Adaptive Systems	Samuel Reyd#334/0882;Ada Diaconescu#75/1461;Jean-Louis Dessalles#16/3834;Lukas Esterle#19/10327	dblp:conf/acsos/ReydDDE24
+2024	paper	Towards a Hybrid Architecture for Self-Adaptive and Self-Organizing Systems	Pia Schweizer#392/6531;Jonas Lange#372/3247;Elia Henrichs#307/4627;Sven Tomforde#58/3801;Christian Krupitzer#130/9715	dblp:conf/acsos/SchweizerLHTK24
+2024	panel	SISSY Challenges for Socio-Technical Systems	Asimina Mertzani#322/7897;Jeremy Pitt#p/JeremyVPitt;Kirstie L. Bellman#85/6095;Ada Diaconescu#75/1461	https://sissy.telecom-paristech.fr/program.htm
+2025	paper	Intelligent Value-Co-Creation for Cross-Domain and Cross-Perspective Data Fusion in Socio-Technical Systems: Challenges and Future Research Avenues	Sarah Oeste-Reiss#70/11324;Sven Tomforde#58/3801	dblp:conf/acsos/OesteReissT25
+2025	paper	Self-Evaluation can Help Agents Meet Social Expectations	Parisa Salmani#388/7269;Peter R. Lewis#24/4480	dblp:conf/acsos/SalmaniL25
+2025	paper	CoMPass: A Roadmap to Collaborative Perception and Autonomy in Maritime Systems	Ghassan Al-Falouji#264/6345;Martina Baiardi#356/4585;Danilo Pianini#35/9084;Sven Tomforde#58/3801	dblp:conf/acsos/AlFaloujiBPT25
+2025	paper	The Underpinnings for Cooperation: Going from Integrated to Cooperating	Kirstie L. Bellman#85/6095;Ada Diaconescu#75/1461;Phyllis R. Nelson#83/3603;David W. King#212/5613;Christopher Landauer#32/145	dblp:conf/acsos/BellmanDNKL25
+2025	paper	Science Beyond Quantification? Integrating Objective and Subjective Views in Unpredictable Worlds	Ada Diaconescu#75/1461;Marc Delepouve#420/9778;Emmanuel Ferrand#17/5695	dblp:conf/acsos/DiaconescuDF25
+2025	paper	Towards Self-Adaptive Monitoring of Storage Environments with Distributed Sensor Systems	Elia Henrichs#307/4627;Florian Stoll#420/9587;Christian Krupitzer#130/9715	dblp:conf/acsos/HenrichsSK25
+2025	paper	Revisiting Artificial Brains	David W. King#212/5613	dblp:conf/acsos/King25
+2025	paper	Complexity Magnifiers Simplify Environment Models	Christopher Landauer#32/145	dblp:conf/acsos/Landauer25
+2025	paper	A Hybrid Architecture for an Autonomous Maritime Water-Taxi Fleet	Jonas Lange#372/3247;Pia Schweizer#392/6531;Ghassan Al-Falouji#264/6345;Christian Krupitzer#130/9715;Sven Tomforde#58/3801	dblp:conf/acsos/LangeSAKT25
+2025	paper	Multi-Perspective Explanations for Multi-Agent Systems	Nathan Lloyd#365/2703;Peter R. Lewis#24/4480	dblp:conf/acsos/LloydL25a
+2025	paper	Think Before You Act: Popperian Expectations for Adaptive Agents	John R. E. Mills#420/8987;Peter R. Lewis#24/4480	dblp:conf/acsos/MillsL25
+2025	paper	Adding Biologically-Inspired Design Approaches to Engineered Systems	Phyllis R. Nelson#83/3603;Kirstie L. Bellman#85/6095;Christopher Landauer#32/145	dblp:conf/acsos/NelsonBL25
+2026	paper	Self-Adaptive Information Sharing in Heterogeneous Vehicular Multi-Agent Systems	Martina Baiardi#356/4585;Danilo Pianini#35/9084;Elsy Kaddoum#54/2292;Valérie Camps#62/1485	dblp:conf/acsos/BaiardiPKC26
+2026	paper	Toward Safe Aggregate Computing: A Distributed Control-Theoretic Safety Filter for Robot Swarms	Angela Cortecchia#392/6452;Alessandro Papadopoulos#92/9596;Danilo Pianini#35/9084	dblp:conf/acsos/CortecchiaPP26
+2026	paper	Hybrid Clumping: a Self-integration Basis for Complex Structures and Collective Dynamics	Ada Diaconescu#75/1461;Kirstie L. Bellman#85/6095;Christopher Landauer#32/145;Phyllis R. Nelson#83/3603;David W. King#212/5613	dblp:conf/acsos/DiaconescuBLNK26
+2026	paper	Controller Architecture Variants for Robust Self-Organizing Energy Systems	Emilie Frost#261/9399;Astrid Nieße#123/3528	dblp:conf/acsos/FrostN26
+2026	paper	Learning-enabled hybrid multi-agent coordination for resilient self-integrating systems	Elsy Kaddoum#54/2292;Ghassan Al-Falouji#264/6345;Martina Baiardi#356/4585;Danilo Pianini#35/9084;Sven Tomforde#58/3801	dblp:conf/acsos/KaddoumABPT26
+2026	paper	Emergent Multi-Behavior Strategies in Swarm Agents from Foraging-Predator Pressures	Gilbert L. Peterson#59/722;David W. King#212/5613	dblp:conf/acsos/PetersonK26
+2026	paper	Real-World Adaptation of a Swarm Algorithm for Different Following Formations using ROS2-based Crazyflie Drones	Oliver Kosak#170/3536;Philipp Kastenmüller#389/6968;Vinzenz Malke#445/0008;Felix Nebel#448/2493;Wolfgang Reif#r/WolfgangReif	dblp:conf/acsos/KosakKMNR26
+2026	paper	Distributed Online Allocation of Robot Teams for Flexible Manufacturing	Christian Lehner#406/6075;Oliver Kosak#170/3536;Hella Ponsar#222/0440;Liliane Knof#451/2530;Wolfgang Reif#r/WolfgangReif	dblp:conf/acsos/LehnerKPKR26
+2026	paper	Popperian Expectations for One-Shot Adaptation in Dynamic Environments	John R. E. Mills#420/8987;Peter R. Lewis#24/4480	dblp:conf/acsos/MillsL26
+2026	paper	Progressive MAPE-K with Simulation-in-the-Loop RL Retraining for Autonomous Robots	Sahar Nasimi Nezhad#412/3855;Cláudio Gomes#96/7136;Thomas Wright#59/5426;Lukas Esterle#19/10327;Bert Van Acker#174/9129;Paul De Meulenaere#94/10403	dblp:conf/acsos/NezhadGWEAM26
+2026	paper	Interventions Matter: the Role of Sampling Distributions in Detecting Causal Emergence	Samuel Reyd#334/0882;Ada Diaconescu#75/1461;Jean-Louis Dessalles#16/3834	dblp:conf/acsos/ReydDD26a
+2026	paper	Decision Interpretability for Evolutionary Rule Learning-based Controllers in Self-Adaptive and Self-Improving Systems	Connor Schönberner#335/8213;Sven Tomforde#58/3801;Michael Heider#188/9548	dblp:conf/acsos/SchonbernerTH26
+2026	paper	Agency-oriented Layering of Models in Self-Integrating Systems	Matt Selway#130/7732;Rebecca Morgan#192/6097;Wolfgang Mayer#50/5315;Georg Grossmann#89/733;Markus Stumptner#s/MarkusStumptner	dblp:conf/acsos/SelwayMMGS26
+2026	paper	A Vision of System-level Adaptation in Digital Twin Networks	Prasad Talasila#212/5366;Riccardo Sieve#377/3958;Roberto Casadei#183/5159;Samuele Burattini#347/7578;Lukas Esterle#19/10327	dblp:conf/acsos/TalasilaSCBE26
+2026	paper	Human-Centred Organic Computing Systems	Sebastian von Mammen#46/1264;Michael Heider#188/9548;Christian Krupitzer#130/9715;Anthony Stein#146/5825;Gregor Schiele#97/4594;Sven Tomforde#58/3801;Stefan Wildermann#24/5422	dblp:conf/acsos/MammenHKSSTW26
+2026	paper	Perspective-Driven Anomaly Detection in Self-Organising Systems: Central, Regional, Decentral?	Svea Wisy#284/7848;Sven Tomforde#58/3801	dblp:conf/acsos/WisyT26

@@ -1,0 +1,21 @@
+# SISSY 2021 (8th SISSY), held with ACSOS (ICAC) 2021
+# source: dblp (conf/acsos); https://sissy.telecom-paristech.fr/2021/program.htm (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+AI - Based On The Fly Design of Experiments in Physics and Engineering | Kristina Dingel {Kristina Dingel Dblpcihxgjhg}; Alexander Liehr {Alexander Liehr Dblpdahxegbe}; M. Vogel {M. Vogel Dblpifxdfhc}; Sebastian Degener {Sebastian Degener Dblpbjxbbbgb}; David Meier {David Meier Dblpfcxbdff}; Thoralf Niendorf {Thoralf Niendorf Dblpbiaxjifg}; Arno Ehresmann {Arno Ehresmann Dblpbijxbfie}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}
+An Information-oriented View of Multi-Scale Systems | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Louisa Jane Di Felice {Louisa Jane Di Felice Dblpcegxdcca}; Patricia Mellodge {Patricia Mellodge Dblpbdbxgbcd}
+Augmented Collective Digital Twins for Self-Organising Cyber-Physical Systems | Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Andrea Placuzzi {Andrea Placuzzi Dblpcicxcedh}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}; Danny Weyns {Danny Weyns Dblpwxdannyweyns}
+Digital Shadows in Self-Improving System Integration: A Concept U sing Generative Modelling | Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Digital twins for collaboration and self-integration | Lukas Esterle {Lukas Esterle Dblpbjxbadch}; Cláudio Gomes {Cláudio Gomes Dblpjgxhbdg}; Mirgita Frasheri {Mirgita Frasheri Dblpbjjxjefd}; Henrik Ejersbo {Henrik Ejersbo Dblpcjgxdida}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Peter Gorm Larsen {Peter Gorm Larsen Dblpeaxggha}
+Learn to Sense vs. Sense to Learn: A System Self-Integration Approach | Davide Andrea Guastella {Davide Andrea Guastella Dblpbhgxcjdj}; Evangelos Pournaras {Evangelos Pournaras Dblpdcxdhff}
+Modeling and Integration for Complex Systems | Christopher Landauer {Christopher Landauer Dblpdcxbef}
+Multi - Level Online Learning and Reasoning for Self-Integrating Systems | Marius Pol {Marius Pol Dblpbgixchhe}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+OHODIN - Online Anomaly Detection for Data Streams | Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Six Software Engineering Principles for Smarter Cyber-Physical Systems | Danny Weyns {Danny Weyns Dblpwxdannyweyns}; Tomás Bures {Tomás Bures Dblpdixbfac}; Radu Calinescu {Radu Calinescu Dblpbfxcbje}; Barnaby Craggs {Barnaby Craggs Dblpbeexfcjd}; John S. Fitzgerald {John S. Fitzgerald Dblpahxbfdg}; David Garlan {David Garlan Dblpabxccab}; Bashar Nuseibeh {Bashar Nuseibeh Dblpcgxbdbj}; Liliana Pasquale {Liliana Pasquale Dblphfxcdgf}; Awais Rashid {Awais Rashid Dblpcgxddda}; Ivan Ruchkin {Ivan Ruchkin Dblpbbhxdegf}; Bradley R. Schmerl {Bradley R. Schmerl Dblpbfxdefd}
+The Problem with Real-World Novelty Detection - Issues in Multivariate Probabilistic Models | Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Abdul Hannan {Abdul Hannan Dblpbejxcgbf}; Zhixin Huang {Zhixin Huang Dblphbxbabhf}; Chandana Nivarthi {Chandana Nivarthi Dblpdbfxiieg}; Stephan Vogt {Stephan Vogt Dblpbjfxbeei}
+Towards a Method for Characterizing and Improving Integration among Different Systems | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+Towards a Plug-In Architecture to Enable Self-Adaptation through Middleware | Sharmin Jahan {Sharmin Jahan Dblpcahxdefa}; Ian Riley {Ian Riley Dblpbjdxbafa}; Alonzo Sabino {Alonzo Sabino Dblpdahxehee}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
+Verification and Uncertainties in Self-integrating System | Lukas Esterle {Lukas Esterle Dblpbjxbadch}; Barry Porter {Barry Porter Dblpfjxebga}; Jim Woodcock {Jim Woodcock Dblpwxjwoodcock}
+@session Session 1 | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+@session Session 2 | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+@session Session 3 | Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+@session Session 4 | Sven Tomforde {Sven Tomforde Dblpfixdiab}

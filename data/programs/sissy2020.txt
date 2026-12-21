@@ -1,0 +1,21 @@
+# SISSY 2020 (7th SISSY), held with ACSOS (ICAC) 2020
+# source: dblp (conf/acsos); https://sissy.telecom-paristech.fr/2020/program.htm (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Fairness, Performance, and Robustness: Is There a CAP Theorem for Self-adaptive and Self-organising Systems? | Sven Tomforde {Sven Tomforde Dblpfixdiab}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}
+Self-Integration in Mediated-Reality Systems: a Socio-Technical Perspective | Jean Botev {Jean Botev Dblpfdxdcjf}
+The Competence Awareness Window: Knowing what I can and cannot do | Lukas Esterle {Lukas Esterle Dblpbjxbadch}; John N. A. Brown {John N. A. Brown Dblpbbjxadbi}
+Normal-Wishart Clustering for Novelty Detection | Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Jörn Schmeißing {Jörn Schmeißing Dblpcdcxeghb}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}
+2020 Hindsight: Systems Need to Determine Whether or Not They Did Their Best | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+Opportunistic Meta-Learning: A Case Study for Quality Assurance in Industry 4.0 Environments | Simon Reichhuber {Simon Reichhuber Dblpcfcxiifa}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+I'm already optimal: the Dunning-Kruger Effect, Sociogenesis, and Self-Integration | John N. A. Brown {John N. A. Brown Dblpbbjxadbi}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+A Cognitive Control System for Managing Runtime Uncertainty in Self-Integrating Autonomic Systems | Marius Pol {Marius Pol Dblpbgixchhe}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+Situational Trust in Self-aware Collaborating Systems | Alessandro Vittorio Papadopoulos {Alessandro Vittorio Papadopoulos Dblpjcxjfjg}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+Toward a Negotiation Framework for Self-Integration | Ian Riley {Ian Riley Dblpbjdxbafa}; Sharmin Jahan {Sharmin Jahan Dblpcahxdefa}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
+Teaming With Self-Integrating Systems | Christopher Landauer {Christopher Landauer Dblpdcxbef}
+Predictive Autonomous Runtime Modeling for Interwoven Systems | Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}
+A Decentralized Approach to Explanatory Artificial Intelligence for Autonomic Systems | Étienne Houzé {Étienne Houzé Dblpchhxadag}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Jean-Louis Dessalles {Jean-Louis Dessalles Dblpbgxdide}; David Menga {David Menga Dblphjxggaf}; Mathieu Schumann {Mathieu Schumann Dblpbijxfeih}
+@panel What can I do? What did I do? A SISSY system perspective | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}; John N. A. Brown {John N. A. Brown Dblpbbjxadbi}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}
+@panel Human inspirations for SISSY systems | John N. A. Brown {John N. A. Brown Dblpbbjxadbi}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}; Jean Botev {Jean Botev Dblpfdxdcjf}; Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}; Alessandro Vittorio Papadopoulos {Alessandro Vittorio Papadopoulos Dblpjcxjfjg}
+@panel Teaming with the Unexpected | Christopher Landauer {Christopher Landauer Dblpdcxbef}; Ian Riley {Ian Riley Dblpbjdxbafa}; Sharmin Jahan {Sharmin Jahan Dblpcahxdefa}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}; Simon Reichhuber {Simon Reichhuber Dblpcfcxiifa}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+@panel Detecting and Dealing with the Unexpected | Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Jörn Schmeißing {Jörn Schmeißing Dblpcdcxeghb}; Étienne Houzé {Étienne Houzé Dblpchhxadag}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Jean-Louis Dessalles {Jean-Louis Dessalles Dblpbgxdide}; David Menga {David Menga Dblphjxggaf}; Mathieu Schumann {Mathieu Schumann Dblpbijxfeih}; Marius Pol {Marius Pol Dblpbgixchhe}

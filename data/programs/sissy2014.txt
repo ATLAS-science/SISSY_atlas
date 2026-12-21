@@ -1,0 +1,13 @@
+# SISSY 2014 (1st SISSY), held with SASO 2014
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Interwoven Systems: Self-Improving Systems Integration | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Rolf P. Würtz {Rolf P. Würtz Dblpijxedgd}
+Self-Adapting Multi-sensor Systems: A Concept for Self-Improvement and Self-Healing Techniques | Martin Jänicke {Martin Jänicke Dblpfcxibdh}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Paul Lukowicz {Paul Lukowicz Dblplxpaullukowicz}; David Bannach {David Bannach Dblpfdxgggj}
+An Analysis of Decision-Making Techniques in Dynamic, Self-Adaptive Systems | Pawel M. Idziak {Pawel M. Idziak Dblpjfxfcfc}; Siobhán Clarke {Siobhán Clarke Dblpcxsclarke}
+Process Planning and Self-Improvement in Cyber-Physical Systems | Christopher Landauer {Christopher Landauer Dblpdcxbef}; Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+"Know Thyself" - Computational Self-Reflection in Intelligent Technical Systems | Sven Tomforde {Sven Tomforde Dblpfixdiab}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Sebastian von Mammen {Sebastian von Mammen Dblpegxbcge}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Kurt Geihs {Kurt Geihs Dblpgxkurtgeihs}
+A Simulator to Validate the Concept of Artificial DNA for Self-Building Embedded Systems | Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}; Mathias Pacher {Mathias Pacher Dblphexfgdd}; Benjamin Betting {Benjamin Betting Dblpgfxbbddh}
+Self-Integration for Virtualization of Embedded Many-Core Systems | Stefan Wildermann {Stefan Wildermann Dblpcexfecc}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Robust Self-Monitoring in Trusted Desktop Grids for Self-Configuration at Runtime | Jan Kantert {Jan Kantert Dblpbebxgaeg}; Sarah Edenhofer {Sarah Edenhofer Dblpbcgxbaad}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Advanced Attacks to Trusted Communities in Multi-agent Systems | Jan Kantert {Jan Kantert Dblpbebxgaeg}; Lukas Klejnowski {Lukas Klejnowski Dblpbhxhjcd}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}

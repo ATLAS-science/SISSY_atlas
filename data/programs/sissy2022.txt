@@ -1,0 +1,13 @@
+# SISSY 2022 (9th SISSY), held with ACSOS (ICAC) 2022
+# source: dblp (conf/acsos); https://sissy.telecom-paristech.fr/2022/program.htm (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+Self-modeling - a practical example of why it's hard | Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}; Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Christopher Landauer {Christopher Landauer Dblpdcxbef}
+Towards Modular Digital Twins of Robot Systems | Daniella Tola {Daniella Tola Dblpciexiafe}; Till Böttjer {Till Böttjer Dblpddcxiabj}; Peter Gorm Larsen {Peter Gorm Larsen Dblpeaxggha}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+Identifying Adaptation Changes in Collections of Self-Adaptive Systems | Martin Goller {Martin Goller Dblpcgdxddaj}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+A Heuristic for an Online Applicability of Anomaly Detection Techniques | Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Torben Neumann {Torben Neumann Dblpddcxicaj}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Using Design Questions to Analyze System Adaptation Potential | Allen Marshall {Allen Marshall Dblpbhdxbfbb}; Ian Riley {Ian Riley Dblpbjdxbafa}; Logan Quirk {Logan Quirk Dblpddcxhjfi}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
+Lensing: It is All About Perspective | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; David King {David King Dblphjxbiej}; Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Christopher Landauer {Christopher Landauer Dblpdcxbef}; Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}
+Self-Aware Microsystems | Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}
+@session Session 1 | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+@session Session 2 | Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+@session Session 4 | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}

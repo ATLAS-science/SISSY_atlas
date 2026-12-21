@@ -1,0 +1,18 @@
+# SISSY 2019 (6th SISSY), held with ACSOS (ICAC) 2019
+# source: dblp (conf/saso); https://sissy.telecom-paristech.fr/2019/program.htm (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Self-Improving System Integration - On a Definition and Characteristics of the Challenge | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Christopher Landauer {Christopher Landauer Dblpdcxbef}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Code Synthesis in Self-Improving Software Systems | Roberto Rodrigues Filho {Roberto Rodrigues Filho Dblpbghxiaad}; Alexander Wild {Alexander Wild Dblpbdbxddcj}; Barry Porter {Barry Porter Dblpfjxebga}
+Emerging Self-Integration through Coordination of Autonomous Adaptive Systems | Veronika Lesch {Veronika Lesch Dblpcbhxhcbc}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Degrees of Intimacy in SiSSy Systems "How to Join a Team" | Christopher Landauer {Christopher Landauer Dblpdcxbef}
+Towards History-Aware Self-Adaptation with Explanation Capabilities | Antonio García-Domínguez {Antonio García-Domínguez Dblpghxdfia}; Nelly Bencomo {Nelly Bencomo Dblpjgxggih}; Juan Marcelo Parra-Ullauri {Juan Marcelo Parra-Ullauri Dblpcegxjfcf}; Luis Hernán García Paucar {Luis Hernán García Paucar Dblpbggxceid}
+Strategies for Helping SISSY Systems Deal with Knowledge Gaps and Unknowns | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+"When you Believe in Things that you don't Understand": the Effect of Cross-Generational Habits on Self-Improving System Integration | Chloe M. Barnes {Chloe M. Barnes Dblpcegxdceg}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}; John N. A. Brown {John N. A. Brown Dblpbbjxadbi}
+Transfer Learning is a Crucial Capability of Intelligent Systems Self-Integrating at Runtime | Anthony Stein {Anthony Stein Dblpbegxficf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Crossing the Adaptation Boundaries of Distinct Testbeds | Charles Walter {Charles Walter Dblpbjbxdhdd}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
+Test Beds for Component Integration in Energy Systems | Birger Becker {Birger Becker Dblpjfxhjhj}; Sebastian Kochanneck {Sebastian Kochanneck Dblpbgixcibi}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}
+CARS: A Wrappings-Based Test Bed for Self* Cyber-Physical Systems and Their Integration | Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}
+Integration of Pervasive Platforms with iCasa | Philippe Lalanda {Philippe Lalanda Dblpdexefab}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+CHARIOT - Towards a Continuous High-Level Adaptive Runtime Integration Testbed | Chloe M. Barnes {Chloe M. Barnes Dblpcegxdceg}; Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Jean Botev {Jean Botev Dblpfdxdcjf}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Christopher Landauer {Christopher Landauer Dblpdcxbef}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}; Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}; Anthony Stein {Anthony Stein Dblpbegxficf}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+@panel SISSY Systems Testbeds | Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}; Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}

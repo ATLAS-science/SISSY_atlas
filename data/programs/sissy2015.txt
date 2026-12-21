@@ -1,0 +1,12 @@
+# SISSY 2015 (2nd SISSY), held with ACSOS (ICAC) 2015
+# source: dblp (conf/icac) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+An Accusation-Based Strategy to Handle Undesirable Behaviour in Multi-agent Systems | Sarah Edenhofer {Sarah Edenhofer Dblpbcgxbaad}; Christopher Stifter {Christopher Stifter Dblpbgixcicd}; Uwe Jänen {Uwe Jänen Dblpcfxhjce}; Jan Kantert {Jan Kantert Dblpbebxgaeg}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Early Work on the Brain Patch, a Reflective Service for System of Systems Integration | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Christopher A. Landauer {Christopher Landauer Dblpdcxbef}
+Reflecting on Planning Models: A Challenge for Self-Modeling Systems | Jeremy Frank {Jeremy Frank Dblpdcxgh}
+Learning a Dynamic Re-combination Strategy of Forecast Techniques at Runtime | Matthias Sommer {Matthias Sommer Dblpbcixjecf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Distributed Rendering in an Open Self-Organised Trusted Desktop Grid | Jan Kantert {Jan Kantert Dblpbebxgaeg}; Henning Spiegelberg {Henning Spiegelberg Dblpbedxgcaj}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Designing Cooperating Self-Improving Systems | Christopher Landauer {Christopher Landauer Dblpdcxbef}; Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+Structure and Governance of Communities for the Digital Society | Jeremy V. Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+System of Systems Integration Also Includes Hardware Integration: A Small Demonstration of Providing Some Reflection Processes for HW | Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}; Christopher Landauer {Christopher Landauer Dblpdcxbef}; Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Shotaro Goto {Shotaro Goto Dblpbgfxjhbf}; Jesse Taylor {Jesse Taylor Dblpbdexhegc}
