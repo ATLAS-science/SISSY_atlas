@@ -3,8 +3,8 @@ id: sissy
 short: "SISSY"
 name: "International Workshop on Self-Improving System Integration"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SISSY_atlas
-site: https://zebozebo702.github.io/SISSY_atlas/
+repo: https://github.com/ATLAS-science/SISSY_atlas
+site: https://atlas-science.github.io/SISSY_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at SISSY, the International Workshop on Self-Improving System Integration:
   a workshop on systems that join together, and learn to work together better, by themselves. It began in 2014 with SASO in London, met with ICAC in 2015 and 2016 and with SASO in 2017; since 2018 it has met with ICAC and its successor ACSOS every year.

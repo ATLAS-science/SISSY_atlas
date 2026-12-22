@@ -1,6 +1,6 @@
 # SISSY Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/SISSY_atlas/**
+**Open the atlas: https://atlas-science.github.io/SISSY_atlas/**
 
 A map of the people of **SISSY, the International Workshop on Self-Improving System Integration**: a workshop on systems that join together, and learn to work together better, by themselves.
 
