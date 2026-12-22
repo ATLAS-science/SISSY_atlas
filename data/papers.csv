@@ -1,161 +1,161 @@
-edition,year,kind,title,people,session,programme
-1,2014,paper,Interwoven Systems: Self-Improving Systems Integration,Kirstie L. Bellman; Sven Tomforde; Rolf P. Würtz,,sissy2014.txt
-1,2014,paper,Self-Adapting Multi-sensor Systems: A Concept for Self-Improvement and Self-Healing Techniques,Martin Jänicke; Bernhard Sick; Paul Lukowicz; David Bannach,,sissy2014.txt
-1,2014,paper,"An Analysis of Decision-Making Techniques in Dynamic, Self-Adaptive Systems",Pawel M. Idziak; Siobhán Clarke,,sissy2014.txt
-1,2014,paper,Process Planning and Self-Improvement in Cyber-Physical Systems,Christopher Landauer; Kirstie L. Bellman,,sissy2014.txt
-1,2014,paper,"""Know Thyself"" - Computational Self-Reflection in Intelligent Technical Systems",Sven Tomforde; Jörg Hähner; Sebastian von Mammen; Christian Gruhl; Bernhard Sick; Kurt Geihs,,sissy2014.txt
-1,2014,paper,A Simulator to Validate the Concept of Artificial DNA for Self-Building Embedded Systems,Uwe Brinkschulte; Mathias Pacher; Benjamin Betting,,sissy2014.txt
-1,2014,paper,Self-Integration for Virtualization of Embedded Many-Core Systems,Stefan Wildermann; Jürgen Teich,,sissy2014.txt
-1,2014,paper,Robust Self-Monitoring in Trusted Desktop Grids for Self-Configuration at Runtime,Jan Kantert; Sarah Edenhofer; Sven Tomforde; Jörg Hähner; Christian Müller-Schloer,,sissy2014.txt
-1,2014,paper,Advanced Attacks to Trusted Communities in Multi-agent Systems,Jan Kantert; Lukas Klejnowski; Sven Tomforde; Jörg Hähner; Christian Müller-Schloer,,sissy2014.txt
-2,2015,paper,An Accusation-Based Strategy to Handle Undesirable Behaviour in Multi-agent Systems,Sarah Edenhofer; Christopher Stifter; Uwe Jänen; Jan Kantert; Sven Tomforde; Jörg Hähner; Christian Müller-Schloer,,sissy2015.txt
-2,2015,paper,"Early Work on the Brain Patch, a Reflective Service for System of Systems Integration",Kirstie L. Bellman; Christopher Landauer,,sissy2015.txt
-2,2015,paper,Reflecting on Planning Models: A Challenge for Self-Modeling Systems,Jeremy Frank,,sissy2015.txt
-2,2015,paper,Learning a Dynamic Re-combination Strategy of Forecast Techniques at Runtime,Matthias Sommer; Sven Tomforde; Jörg Hähner,,sissy2015.txt
-2,2015,paper,Distributed Rendering in an Open Self-Organised Trusted Desktop Grid,Jan Kantert; Henning Spiegelberg; Sven Tomforde; Jörg Hähner; Christian Müller-Schloer,,sissy2015.txt
-2,2015,paper,Designing Cooperating Self-Improving Systems,Christopher Landauer; Kirstie L. Bellman,,sissy2015.txt
-2,2015,paper,Structure and Governance of Communities for the Digital Society,Jeremy Pitt; Ada Diaconescu,,sissy2015.txt
-2,2015,paper,System of Systems Integration Also Includes Hardware Integration: A Small Demonstration of Providing Some Reflection Processes for HW,Phyllis R. Nelson; Christopher Landauer; Kirstie L. Bellman; Shotaro Goto; Jesse Taylor,,sissy2015.txt
-3,2016,keynote,Goal-oriented Holonic Architectures for Complex Socio-technical Systems,Ada Diaconescu,,sissy2016.txt
-3,2016,paper,An Organic Computing Perspective on Self-Improving System Interweaving at Runtime,Sven Tomforde; Stefan Rudolph; Kirstie L. Bellman; Rolf P. Würtz,,sissy2016.txt
-3,2016,paper,"Towards Self-Improving Activity Recognition Systems Based on Probabilistic, Generative Models",Martin Jänicke; Sven Tomforde; Bernhard Sick,,sissy2016.txt
-3,2016,paper,Towards Dynamic Epistemic Learning of Actions for Self-Improving Agents and Multi-agent Systems,Shuai Wang,,sissy2016.txt
-3,2016,paper,Predictive Load Balancing in Cloud Computing Environments Based on Ensemble Forecasting,Matthias Sommer; Michael Klink; Sven Tomforde; Jörg Hähner,,sissy2016.txt
-3,2016,paper,Comparison of Approaches for Self-Improvement in Self-Adaptive Systems,Christian Krupitzer; Felix Maximilian Roth; Martin Pfannemüller; Christian Becker,,sissy2016.txt
-3,2016,paper,Lifelong Learning and Collaboration of Smart Technical Systems in Open-Ended Environments - Opportunistic Collaborative Interactive Learning,Gernot Bahle; Adrian Calma; Jan Marco Leimeister; Paul Lukowicz; Sarah Oeste-Reiss; Tobias Reitmaier; Albrecht Schmidt; Bernhard Sick; Gerd Stumme; Katharina Anna Zweig,,sissy2016.txt
-3,2016,paper,Improving Reliability and Reducing Overhead in Low-Power Sensor Networks Using Trust and Forgiveness,Jan Kantert; Sven Tomforde; Georg von Zengen; Susanne Weber; Lars C. Wolf; Christian Müller-Schloer,,sissy2016.txt
-3,2016,paper,Model-Based Cooperative System Engineering and Integration,Christopher Landauer; Kirstie L. Bellman,,sissy2016.txt
-4,2017,paper,Learning to Learn: Dynamic Runtime Exploitation of Various Knowledge Sources and Machine Learning Paradigms,Adrian Calma; Daniel Kottke; Bernhard Sick; Sven Tomforde,,sissy2017.txt
-4,2017,paper,Integration by Negotiated Behavior Restrictions,Christopher Landauer; Kirstie L. Bellman,,sissy2017.txt
-4,2017,paper,Adapting Compliance of Security Requirements in Multi-Tenant Applications,Sarra M. Alqahtani; Xinchi He; Rose F. Gamble,,sissy2017.txt
-4,2017,paper,Managing a Posteriori Federations,Craig A. Lee,,sissy2017.txt
-4,2017,paper,Cue Integration by Similarity Rank List Coding - Application to Invariant Object Recognition,Raul Grieben; Rolf P. Würtz,,sissy2017.txt
-4,2017,paper,System Discovery through Neocortical Architectures and Experimental Play,Jacob S. Everist,,sissy2017.txt
-4,2017,paper,Ensuring Appropriate Use of Computational Resources in Interwoven Systems,Phyllis R. Nelson,,sissy2017.txt
-4,2017,paper,"Models and Methods for a High Autonomy, Self-Improving Surgical Training System",Jerzy W. Rozenblit,,sissy2017.txt
-4,2017,paper,The SISSY Challenge: Expected and Unexpected Integration,Kirstie L. Bellman,,sissy2017.txt
-4,2017,paper,Self-Integrating and Self-Improving Systems Must Be Socially Sensitive,Peter R. Lewis,,sissy2017.txt
-5,2018,paper,Self-Improving System Integration - Status and Challenges after Five Years of SISSY,Kirstie L. Bellman; Jean Botev; Ada Diaconescu; Lukas Esterle; Christian Gruhl; Christopher Landauer; Peter R. Lewis; Anthony Stein; Sven Tomforde; Rolf P. Würtz,,sissy2018.txt
-5,2018,paper,Hierarchical Self-Awareness and Authority for Scalable Self-Integrating Systems,Ada Diaconescu; Barry Porter; Roberto Rodrigues Filho; Evangelos Pournaras,,sissy2018.txt
-5,2018,paper,Security Issues in Self-Improving System Integration - Challenges and Solution Strategies,Henner Heck; Bernhard Sick; Sven Tomforde,,sissy2018.txt
-5,2018,paper,SATISFy: Towards a Self-Learning Analyzer for Time Series Forecasting in Self-Improving Systems,Christian Krupitzer; Martin Pfannemüller; Jean Kaddour; Christian Becker,,sissy2018.txt
-5,2018,paper,Coopetitive Soft Gating Ensemble,Jens Schreiber; Maarten Bieshaar; Andre Gensler; Bernhard Sick; Stephan Deist,,sissy2018.txt
-5,2018,paper,Aspects of Measuring and Evaluating the Integration Status of a (Sub-)System at Runtime,Christian Gruhl; Sven Tomforde; Bernhard Sick,,sissy2018.txt
-5,2018,paper,A Concept for Proactive Knowledge Construction in Self-Learning Autonomous Systems,Anthony Stein; Sven Tomforde; Ada Diaconescu; Jörg Hähner; Christian Müller-Schloer,,sissy2018.txt
-5,2018,paper,Adaptive Coordination to Complete Mission Goals,Sharmin Jahan; Charles Walter; Sarra M. Alqahtani; Rose F. Gamble,,sissy2018.txt
-5,2018,paper,Using Game Theory to Manage Self-Aware Unmanned Aerial Systems,Venkata Mandadapu; Christopher Stewart,,sissy2018.txt
-5,2018,paper,Outriggers and Training Wheels for Cooperating Systems,Christopher Landauer,,sissy2018.txt
-5,2018,paper,What Reasonable Guarantees Can We Make for a SISSY System,Kirstie L. Bellman,,sissy2018.txt
-5,2018,paper,Improving Security and Interoperability of Interwoven Systems through Rigorous Selective Encapsulation of Critical Physical Resources,Phyllis R. Nelson,,sissy2018.txt
-5,2018,paper,Levels of Networked Self-Awareness,Lukas Esterle; John N. A. Brown,,sissy2018.txt
-6,2019,paper,Self-Improving System Integration - On a Definition and Characteristics of the Challenge,Kirstie L. Bellman; Christian Gruhl; Christopher Landauer; Sven Tomforde,,sissy2019.txt
-6,2019,paper,Code Synthesis in Self-Improving Software Systems,Roberto Rodrigues Filho; Alexander Wild; Barry Porter,,sissy2019.txt
-6,2019,paper,Emerging Self-Integration through Coordination of Autonomous Adaptive Systems,Veronika Lesch; Christian Krupitzer; Sven Tomforde,,sissy2019.txt
-6,2019,paper,"Degrees of Intimacy in SiSSy Systems ""How to Join a Team""",Christopher Landauer,,sissy2019.txt
-6,2019,paper,Towards History-Aware Self-Adaptation with Explanation Capabilities,Antonio García-Domínguez; Nelly Bencomo; Juan Marcelo Parra-Ullauri; Luis Hernán García Paucar,,sissy2019.txt
-6,2019,paper,Strategies for Helping SISSY Systems Deal with Knowledge Gaps and Unknowns,Kirstie L. Bellman,,sissy2019.txt
-6,2019,paper,"""When you Believe in Things that you don't Understand"": the Effect of Cross-Generational Habits on Self-Improving System Integration",Chloe M. Barnes; Lukas Esterle; John N. A. Brown,,sissy2019.txt
-6,2019,paper,Transfer Learning is a Crucial Capability of Intelligent Systems Self-Integrating at Runtime,Anthony Stein; Sven Tomforde,,sissy2019.txt
-6,2019,paper,Crossing the Adaptation Boundaries of Distinct Testbeds,Charles Walter; Rose F. Gamble,,sissy2019.txt
-6,2019,paper,Test Beds for Component Integration in Energy Systems,Birger Becker; Sebastian Kochanneck; Hartmut Schmeck,,sissy2019.txt
-6,2019,paper,CARS: A Wrappings-Based Test Bed for Self* Cyber-Physical Systems and Their Integration,Phyllis R. Nelson,,sissy2019.txt
-6,2019,paper,Integration of Pervasive Platforms with iCasa,Philippe Lalanda; Ada Diaconescu,,sissy2019.txt
-6,2019,paper,CHARIOT - Towards a Continuous High-Level Adaptive Runtime Integration Testbed,Chloe M. Barnes; Kirstie L. Bellman; Jean Botev; Ada Diaconescu; Lukas Esterle; Christian Gruhl; Christopher Landauer; Peter R. Lewis; Phyllis R. Nelson; Anthony Stein; Christopher Stewart; Sven Tomforde,,sissy2019.txt
-6,2019,panel,SISSY Systems Testbeds,Rose F. Gamble; Hartmut Schmeck; Phyllis R. Nelson; Christopher Stewart; Ada Diaconescu,,sissy2019.txt
-7,2020,paper,"Fairness, Performance, and Robustness: Is There a CAP Theorem for Self-adaptive and Self-organising Systems?",Sven Tomforde; Christian Gruhl,,sissy2020.txt
-7,2020,paper,Self-Integration in Mediated-Reality Systems: a Socio-Technical Perspective,Jean Botev,,sissy2020.txt
-7,2020,paper,The Competence Awareness Window: Knowing what I can and cannot do,Lukas Esterle; John N. A. Brown,,sissy2020.txt
-7,2020,paper,Normal-Wishart Clustering for Novelty Detection,Christian Gruhl; Jörn Schmeißing; Sven Tomforde; Bernhard Sick,,sissy2020.txt
-7,2020,paper,2020 Hindsight: Systems Need to Determine Whether or Not They Did Their Best,Kirstie L. Bellman,,sissy2020.txt
-7,2020,paper,Opportunistic Meta-Learning: A Case Study for Quality Assurance in Industry 4.0 Environments,Simon Reichhuber; Sven Tomforde,,sissy2020.txt
-7,2020,paper,"I'm already optimal: the Dunning-Kruger Effect, Sociogenesis, and Self-Integration",John N. A. Brown; Lukas Esterle,,sissy2020.txt
-7,2020,paper,A Cognitive Control System for Managing Runtime Uncertainty in Self-Integrating Autonomic Systems,Marius Pol; Ada Diaconescu,,sissy2020.txt
-7,2020,paper,Situational Trust in Self-aware Collaborating Systems,Alessandro Vittorio Papadopoulos; Lukas Esterle,,sissy2020.txt
-7,2020,paper,Toward a Negotiation Framework for Self-Integration,Ian Riley; Sharmin Jahan; Rose F. Gamble,,sissy2020.txt
-7,2020,paper,Teaming With Self-Integrating Systems,Christopher Landauer,,sissy2020.txt
-7,2020,paper,Predictive Autonomous Runtime Modeling for Interwoven Systems,Phyllis R. Nelson,,sissy2020.txt
-7,2020,paper,A Decentralized Approach to Explanatory Artificial Intelligence for Autonomic Systems,Étienne Houzé; Ada Diaconescu; Jean-Louis Dessalles; David Menga; Mathieu Schumann,,sissy2020.txt
-7,2020,panel,What can I do? What did I do? A SISSY system perspective,Kirstie L. Bellman; Lukas Esterle; John N. A. Brown; Sven Tomforde; Christian Gruhl,,sissy2020.txt
-7,2020,panel,Human inspirations for SISSY systems,John N. A. Brown; Lukas Esterle; Jean Botev; Phyllis R. Nelson; Alessandro Vittorio Papadopoulos,,sissy2020.txt
-7,2020,panel,Teaming with the Unexpected,Christopher Landauer; Ian Riley; Sharmin Jahan; Rose F. Gamble; Simon Reichhuber; Sven Tomforde,,sissy2020.txt
-7,2020,panel,Detecting and Dealing with the Unexpected,Christian Gruhl; Sven Tomforde; Bernhard Sick; Jörn Schmeißing; Étienne Houzé; Ada Diaconescu; Jean-Louis Dessalles; David Menga; Mathieu Schumann; Marius Pol,,sissy2020.txt
-8,2021,paper,AI - Based On The Fly Design of Experiments in Physics and Engineering,Kristina Dingel; Alexander Liehr; M. Vogel; Sebastian Degener; David Meier; Thoralf Niendorf; Arno Ehresmann; Bernhard Sick,,sissy2021.txt
-8,2021,paper,An Information-oriented View of Multi-Scale Systems,Ada Diaconescu; Louisa Jane Di Felice; Patricia Mellodge,,sissy2021.txt
-8,2021,paper,Augmented Collective Digital Twins for Self-Organising Cyber-Physical Systems,Roberto Casadei; Andrea Placuzzi; Mirko Viroli; Danny Weyns,,sissy2021.txt
-8,2021,paper,Digital Shadows in Self-Improving System Integration: A Concept U sing Generative Modelling,Ghassan Al-Falouji; Christian Gruhl; Sven Tomforde,,sissy2021.txt
-8,2021,paper,Digital twins for collaboration and self-integration,Lukas Esterle; Cláudio Gomes; Mirgita Frasheri; Henrik Ejersbo; Sven Tomforde; Peter Gorm Larsen,,sissy2021.txt
-8,2021,paper,Learn to Sense vs. Sense to Learn: A System Self-Integration Approach,Davide Andrea Guastella; Evangelos Pournaras,,sissy2021.txt
-8,2021,paper,Modeling and Integration for Complex Systems,Christopher Landauer,,sissy2021.txt
-8,2021,paper,Multi - Level Online Learning and Reasoning for Self-Integrating Systems,Marius Pol; Ada Diaconescu,,sissy2021.txt
-8,2021,paper,OHODIN - Online Anomaly Detection for Data Streams,Christian Gruhl; Sven Tomforde,,sissy2021.txt
-8,2021,paper,Six Software Engineering Principles for Smarter Cyber-Physical Systems,Danny Weyns; Tomás Bures; Radu Calinescu; Barnaby Craggs; John S. Fitzgerald; David Garlan; Bashar Nuseibeh; Liliana Pasquale; Awais Rashid; Ivan Ruchkin; Bradley R. Schmerl,,sissy2021.txt
-8,2021,paper,The Problem with Real-World Novelty Detection - Issues in Multivariate Probabilistic Models,Christian Gruhl; Abdul Hannan; Zhixin Huang; Chandana Nivarthi; Stephan Vogt,,sissy2021.txt
-8,2021,paper,Towards a Method for Characterizing and Improving Integration among Different Systems,Kirstie L. Bellman,,sissy2021.txt
-8,2021,paper,Towards a Plug-In Architecture to Enable Self-Adaptation through Middleware,Sharmin Jahan; Ian Riley; Alonzo Sabino; Rose F. Gamble,,sissy2021.txt
-8,2021,paper,Verification and Uncertainties in Self-integrating System,Lukas Esterle; Barry Porter; Jim Woodcock,,sissy2021.txt
-8,2021,session,Session 1,Ada Diaconescu,,sissy2021.txt
-8,2021,session,Session 2,Kirstie L. Bellman,,sissy2021.txt
-8,2021,session,Session 3,Lukas Esterle,,sissy2021.txt
-8,2021,session,Session 4,Sven Tomforde,,sissy2021.txt
-9,2022,paper,Self-modeling - a practical example of why it's hard,Phyllis R. Nelson; Kirstie L. Bellman; Christopher Landauer,,sissy2022.txt
-9,2022,paper,Towards Modular Digital Twins of Robot Systems,Daniella Tola; Till Böttjer; Peter Gorm Larsen; Lukas Esterle,,sissy2022.txt
-9,2022,paper,Identifying Adaptation Changes in Collections of Self-Adaptive Systems,Martin Goller; Sven Tomforde,,sissy2022.txt
-9,2022,paper,A Heuristic for an Online Applicability of Anomaly Detection Techniques,Ghassan Al-Falouji; Christian Gruhl; Torben Neumann; Sven Tomforde,,sissy2022.txt
-9,2022,paper,Using Design Questions to Analyze System Adaptation Potential,Allen Marshall; Ian Riley; Logan Quirk; Rose F. Gamble,,sissy2022.txt
-9,2022,paper,Lensing: It is All About Perspective,Ada Diaconescu; David King; Kirstie L. Bellman; Christopher Landauer; Phyllis R. Nelson,,sissy2022.txt
-9,2022,paper,Self-Aware Microsystems,Christian Gruhl; Sven Tomforde; Bernhard Sick,,sissy2022.txt
-9,2022,session,Session 1,Ada Diaconescu,,sissy2022.txt
-9,2022,session,Session 2,Lukas Esterle,,sissy2022.txt
-9,2022,session,Session 4,Kirstie L. Bellman,,sissy2022.txt
-10,2023,paper,A Data-Driven Approach for Modeling Unknown Multi-Scale Systems,Marius Pol; Ada Diaconescu,,sissy2023.txt
-10,2023,paper,Abnormal Behaviour Detection of Self-Adaptive Agents in Traffic Environments,Martin Goller; Ingo Thomsen; Ghassan Al-Falouji; Sven Tomforde,,sissy2023.txt
-10,2023,paper,Disjoint Lookups in Kademlia for Random IDs,Henner Heck; Arno Wacker,,sissy2023.txt
-10,2023,paper,Engage-Envision-Enact: Self-Organised Governance for Self-Improving Socio-Technical Systems,Asimina Mertzani; Matthew Scott; Ciske Smit; Jeremy Pitt,,sissy2023.txt
-10,2023,paper,From Social Robots to Autonomous Surface Vessels' Navigation,Ghassan Al-Falouji; Tom Beyer; Sven Tomforde,,sissy2023.txt
-10,2023,paper,Self-Explanation as a Basis for Self-Integration - The Autonomous Passenger Ferry Scenario,Ghassan Al-Falouji; Lukas Haschke; Dirk Nowotka; Sven Tomforde,,sissy2023.txt
-10,2023,paper,Self- Integration and Agent Compatibility,Christian Gruhl; Bernhard Sick,,sissy2023.txt
-10,2023,paper,Semi-Automatic Integration of Little Languages,Christopher Landauer,,sissy2023.txt
-10,2023,paper,The Development of Play and Self* Systems,Kirstie L. Bellman,,sissy2023.txt
-10,2023,paper,Self-Adaptive Large Language Model (LLM)-Based Multiagent Systems,Nathalia Moraes do Nascimento; Paulo S. C. Alencar; Donald D. Cowan,,sissy2023.txt
-10,2023,panel,How Hard Can It Be - Very! Having self-aware systems correct their models,Phyllis R. Nelson; Christopher Landauer; Sebastian Götz,,sissy2023.txt
-10,2023,session,Social aspects of SISSY systems,Ada Diaconescu,,sissy2023.txt
-10,2023,session,Runtime analysis and modelling of SISSY systems,Lukas Esterle,,sissy2023.txt
-10,2023,session,Agent interaction and communication,Kirstie L. Bellman,,sissy2023.txt
-11,2024,paper,The Idea of Optimization for Self-Improving Systems,Aishwaryaprajna; Kirstie L. Bellman; Christopher Landauer,,sissy2024.txt
-11,2024,paper,Steering Towards Maritime Safety with True Motion Predictions Ensemble,Ghassan Al-Falouji; Tom Beyer; Shang Gao; Sven Tomforde,,sissy2024.txt
-11,2024,paper,Self-Aware Control for Autonomous Underwater Vehicles,Jens Decke; Florian Gerland; Thomas Schomberg; Olaf Wünsch; Bernhard Sick; Christian Gruhl,,sissy2024.txt
-11,2024,paper,An Agent-Based Model of Directional Multi-Herds,Denys Grushchak; Jenna Kline; Danilo Pianini; Nicolas Farabegoli,,sissy2024.txt
-11,2024,paper,Integrating Objective Functions in Self-Modeling Systems,Christopher Landauer,,sissy2024.txt
-11,2024,paper,Multi-Paradigm Integration for the BDI Resurgence,Danilo Pianini; Martina Baiardi; Samuele Burattini; Giovanni Ciatto,,sissy2024.txt
-11,2024,paper,Towards Adaptive Trajectories for Mixed Autonomous and Human-Operated Ships,Danilo Pianini; Sven Tomforde,,sissy2024.txt
-11,2024,paper,A Roadmap for Causality Research in Complex Adaptive Systems,Samuel Reyd; Ada Diaconescu; Jean-Louis Dessalles; Lukas Esterle,,sissy2024.txt
-11,2024,paper,Towards a Hybrid Architecture for Self-Adaptive and Self-Organizing Systems,Pia Schweizer; Jonas Lange; Elia Henrichs; Sven Tomforde; Christian Krupitzer,,sissy2024.txt
-11,2024,panel,SISSY Challenges for Socio-Technical Systems,Asimina Mertzani; Jeremy Pitt; Kirstie L. Bellman; Ada Diaconescu,,sissy2024.txt
-12,2025,paper,Intelligent Value-Co-Creation for Cross-Domain and Cross-Perspective Data Fusion in Socio-Technical Systems: Challenges and Future Research Avenues,Sarah Oeste-Reiss; Sven Tomforde,,sissy2025.txt
-12,2025,paper,Self-Evaluation can Help Agents Meet Social Expectations,Parisa Salmani; Peter R. Lewis,,sissy2025.txt
-12,2025,paper,CoMPass: A Roadmap to Collaborative Perception and Autonomy in Maritime Systems,Ghassan Al-Falouji; Martina Baiardi; Danilo Pianini; Sven Tomforde,,sissy2025.txt
-12,2025,paper,The Underpinnings for Cooperation: Going from Integrated to Cooperating,Kirstie L. Bellman; Ada Diaconescu; Phyllis R. Nelson; David W. King; Christopher Landauer,,sissy2025.txt
-12,2025,paper,Science Beyond Quantification? Integrating Objective and Subjective Views in Unpredictable Worlds,Ada Diaconescu; Marc Delepouve; Emmanuel Ferrand,,sissy2025.txt
-12,2025,paper,Towards Self-Adaptive Monitoring of Storage Environments with Distributed Sensor Systems,Elia Henrichs; Florian Stoll; Christian Krupitzer,,sissy2025.txt
-12,2025,paper,Revisiting Artificial Brains,David W. King,,sissy2025.txt
-12,2025,paper,Complexity Magnifiers Simplify Environment Models,Christopher Landauer,,sissy2025.txt
-12,2025,paper,A Hybrid Architecture for an Autonomous Maritime Water-Taxi Fleet,Jonas Lange; Pia Schweizer; Ghassan Al-Falouji; Christian Krupitzer; Sven Tomforde,,sissy2025.txt
-12,2025,paper,Multi-Perspective Explanations for Multi-Agent Systems,Nathan Lloyd; Peter R. Lewis,,sissy2025.txt
-12,2025,paper,Think Before You Act: Popperian Expectations for Adaptive Agents,John R. E. Mills; Peter R. Lewis,,sissy2025.txt
-12,2025,paper,Adding Biologically-Inspired Design Approaches to Engineered Systems,Phyllis R. Nelson; Kirstie L. Bellman; Christopher Landauer,,sissy2025.txt
-13,2026,paper,Self-Adaptive Information Sharing in Heterogeneous Vehicular Multi-Agent Systems,Martina Baiardi; Danilo Pianini; Elsy Kaddoum; Valérie Camps,,sissy2026.txt
-13,2026,paper,Toward Safe Aggregate Computing: A Distributed Control-Theoretic Safety Filter for Robot Swarms,Angela Cortecchia; Alessandro Vittorio Papadopoulos; Danilo Pianini,,sissy2026.txt
-13,2026,paper,Hybrid Clumping: a Self-integration Basis for Complex Structures and Collective Dynamics,Ada Diaconescu; Kirstie L. Bellman; Christopher Landauer; Phyllis R. Nelson; David W. King,,sissy2026.txt
-13,2026,paper,Controller Architecture Variants for Robust Self-Organizing Energy Systems,Emilie Frost; Astrid Nieße,,sissy2026.txt
-13,2026,paper,Learning-enabled hybrid multi-agent coordination for resilient self-integrating systems,Elsy Kaddoum; Ghassan Al-Falouji; Martina Baiardi; Danilo Pianini; Sven Tomforde,,sissy2026.txt
-13,2026,paper,Emergent Multi-Behavior Strategies in Swarm Agents from Foraging-Predator Pressures,Gilbert L. Peterson; David W. King,,sissy2026.txt
-13,2026,paper,Real-World Adaptation of a Swarm Algorithm for Different Following Formations using ROS2-based Crazyflie Drones,Oliver Kosak; Philipp Kastenmüller; Vinzenz Malke; Felix Nebel; Wolfgang Reif,,sissy2026.txt
-13,2026,paper,Distributed Online Allocation of Robot Teams for Flexible Manufacturing,Christian Lehner; Oliver Kosak; Hella Ponsar; Liliane Knof; Wolfgang Reif,,sissy2026.txt
-13,2026,paper,Popperian Expectations for One-Shot Adaptation in Dynamic Environments,John R. E. Mills; Peter R. Lewis,,sissy2026.txt
-13,2026,paper,Progressive MAPE-K with Simulation-in-the-Loop RL Retraining for Autonomous Robots,Sahar Nasimi Nezhad; Cláudio Gomes; Thomas Wright; Lukas Esterle; Bert Van Acker; Paul De Meulenaere,,sissy2026.txt
-13,2026,paper,Interventions Matter: the Role of Sampling Distributions in Detecting Causal Emergence,Samuel Reyd; Ada Diaconescu; Jean-Louis Dessalles,,sissy2026.txt
-13,2026,paper,Decision Interpretability for Evolutionary Rule Learning-based Controllers in Self-Adaptive and Self-Improving Systems,Connor Schönberner; Sven Tomforde; Michael Heider,,sissy2026.txt
-13,2026,paper,Agency-oriented Layering of Models in Self-Integrating Systems,Matt Selway; Rebecca Morgan; Wolfgang Mayer; Georg Grossmann; Markus Stumptner,,sissy2026.txt
-13,2026,paper,A Vision of System-level Adaptation in Digital Twin Networks,Prasad Talasila; Riccardo Sieve; Roberto Casadei; Samuele Burattini; Lukas Esterle,,sissy2026.txt
-13,2026,paper,Human-Centred Organic Computing Systems,Sebastian von Mammen; Michael Heider; Christian Krupitzer; Anthony Stein; Gregor Schiele; Sven Tomforde; Stefan Wildermann,,sissy2026.txt
-13,2026,paper,"Perspective-Driven Anomaly Detection in Self-Organising Systems: Central, Regional, Decentral?",Svea Wisy; Sven Tomforde,,sissy2026.txt
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Interwoven Systems: Self-Improving Systems Integration,Kirstie L. Bellman; Sven Tomforde; Rolf P. Würtz,,,sissy2014.txt
+1,2014,paper,Self-Adapting Multi-sensor Systems: A Concept for Self-Improvement and Self-Healing Techniques,Martin Jänicke; Bernhard Sick; Paul Lukowicz; David Bannach,,,sissy2014.txt
+1,2014,paper,"An Analysis of Decision-Making Techniques in Dynamic, Self-Adaptive Systems",Pawel M. Idziak; Siobhán Clarke,,,sissy2014.txt
+1,2014,paper,Process Planning and Self-Improvement in Cyber-Physical Systems,Christopher Landauer; Kirstie L. Bellman,,,sissy2014.txt
+1,2014,paper,"""Know Thyself"" - Computational Self-Reflection in Intelligent Technical Systems",Sven Tomforde; Jörg Hähner; Sebastian von Mammen; Christian Gruhl; Bernhard Sick; Kurt Geihs,,,sissy2014.txt
+1,2014,paper,A Simulator to Validate the Concept of Artificial DNA for Self-Building Embedded Systems,Uwe Brinkschulte; Mathias Pacher; Benjamin Betting,,,sissy2014.txt
+1,2014,paper,Self-Integration for Virtualization of Embedded Many-Core Systems,Stefan Wildermann; Jürgen Teich,,,sissy2014.txt
+1,2014,paper,Robust Self-Monitoring in Trusted Desktop Grids for Self-Configuration at Runtime,Jan Kantert; Sarah Edenhofer; Sven Tomforde; Jörg Hähner; Christian Müller-Schloer,,,sissy2014.txt
+1,2014,paper,Advanced Attacks to Trusted Communities in Multi-agent Systems,Jan Kantert; Lukas Klejnowski; Sven Tomforde; Jörg Hähner; Christian Müller-Schloer,,,sissy2014.txt
+2,2015,paper,An Accusation-Based Strategy to Handle Undesirable Behaviour in Multi-agent Systems,Sarah Edenhofer; Christopher Stifter; Uwe Jänen; Jan Kantert; Sven Tomforde; Jörg Hähner; Christian Müller-Schloer,,,sissy2015.txt
+2,2015,paper,"Early Work on the Brain Patch, a Reflective Service for System of Systems Integration",Kirstie L. Bellman; Christopher Landauer,,,sissy2015.txt
+2,2015,paper,Reflecting on Planning Models: A Challenge for Self-Modeling Systems,Jeremy Frank,,,sissy2015.txt
+2,2015,paper,Learning a Dynamic Re-combination Strategy of Forecast Techniques at Runtime,Matthias Sommer; Sven Tomforde; Jörg Hähner,,,sissy2015.txt
+2,2015,paper,Distributed Rendering in an Open Self-Organised Trusted Desktop Grid,Jan Kantert; Henning Spiegelberg; Sven Tomforde; Jörg Hähner; Christian Müller-Schloer,,,sissy2015.txt
+2,2015,paper,Designing Cooperating Self-Improving Systems,Christopher Landauer; Kirstie L. Bellman,,,sissy2015.txt
+2,2015,paper,Structure and Governance of Communities for the Digital Society,Jeremy Pitt; Ada Diaconescu,,,sissy2015.txt
+2,2015,paper,System of Systems Integration Also Includes Hardware Integration: A Small Demonstration of Providing Some Reflection Processes for HW,Phyllis R. Nelson; Christopher Landauer; Kirstie L. Bellman; Shotaro Goto; Jesse Taylor,,,sissy2015.txt
+3,2016,keynote,Goal-oriented Holonic Architectures for Complex Socio-technical Systems,Ada Diaconescu,,,sissy2016.txt
+3,2016,paper,An Organic Computing Perspective on Self-Improving System Interweaving at Runtime,Sven Tomforde; Stefan Rudolph; Kirstie L. Bellman; Rolf P. Würtz,,,sissy2016.txt
+3,2016,paper,"Towards Self-Improving Activity Recognition Systems Based on Probabilistic, Generative Models",Martin Jänicke; Sven Tomforde; Bernhard Sick,,,sissy2016.txt
+3,2016,paper,Towards Dynamic Epistemic Learning of Actions for Self-Improving Agents and Multi-agent Systems,Shuai Wang,,,sissy2016.txt
+3,2016,paper,Predictive Load Balancing in Cloud Computing Environments Based on Ensemble Forecasting,Matthias Sommer; Michael Klink; Sven Tomforde; Jörg Hähner,,,sissy2016.txt
+3,2016,paper,Comparison of Approaches for Self-Improvement in Self-Adaptive Systems,Christian Krupitzer; Felix Maximilian Roth; Martin Pfannemüller; Christian Becker,,,sissy2016.txt
+3,2016,paper,Lifelong Learning and Collaboration of Smart Technical Systems in Open-Ended Environments - Opportunistic Collaborative Interactive Learning,Gernot Bahle; Adrian Calma; Jan Marco Leimeister; Paul Lukowicz; Sarah Oeste-Reiss; Tobias Reitmaier; Albrecht Schmidt; Bernhard Sick; Gerd Stumme; Katharina Anna Zweig,,,sissy2016.txt
+3,2016,paper,Improving Reliability and Reducing Overhead in Low-Power Sensor Networks Using Trust and Forgiveness,Jan Kantert; Sven Tomforde; Georg von Zengen; Susanne Weber; Lars C. Wolf; Christian Müller-Schloer,,,sissy2016.txt
+3,2016,paper,Model-Based Cooperative System Engineering and Integration,Christopher Landauer; Kirstie L. Bellman,,,sissy2016.txt
+4,2017,paper,Learning to Learn: Dynamic Runtime Exploitation of Various Knowledge Sources and Machine Learning Paradigms,Adrian Calma; Daniel Kottke; Bernhard Sick; Sven Tomforde,,,sissy2017.txt
+4,2017,paper,Integration by Negotiated Behavior Restrictions,Christopher Landauer; Kirstie L. Bellman,,,sissy2017.txt
+4,2017,paper,Adapting Compliance of Security Requirements in Multi-Tenant Applications,Sarra M. Alqahtani; Xinchi He; Rose F. Gamble,,,sissy2017.txt
+4,2017,paper,Managing a Posteriori Federations,Craig A. Lee,,,sissy2017.txt
+4,2017,paper,Cue Integration by Similarity Rank List Coding - Application to Invariant Object Recognition,Raul Grieben; Rolf P. Würtz,,,sissy2017.txt
+4,2017,paper,System Discovery through Neocortical Architectures and Experimental Play,Jacob S. Everist,,,sissy2017.txt
+4,2017,paper,Ensuring Appropriate Use of Computational Resources in Interwoven Systems,Phyllis R. Nelson,,,sissy2017.txt
+4,2017,paper,"Models and Methods for a High Autonomy, Self-Improving Surgical Training System",Jerzy W. Rozenblit,,,sissy2017.txt
+4,2017,paper,The SISSY Challenge: Expected and Unexpected Integration,Kirstie L. Bellman,,,sissy2017.txt
+4,2017,paper,Self-Integrating and Self-Improving Systems Must Be Socially Sensitive,Peter R. Lewis,,,sissy2017.txt
+5,2018,paper,Self-Improving System Integration - Status and Challenges after Five Years of SISSY,Kirstie L. Bellman; Jean Botev; Ada Diaconescu; Lukas Esterle; Christian Gruhl; Christopher Landauer; Peter R. Lewis; Anthony Stein; Sven Tomforde; Rolf P. Würtz,,,sissy2018.txt
+5,2018,paper,Hierarchical Self-Awareness and Authority for Scalable Self-Integrating Systems,Ada Diaconescu; Barry Porter; Roberto Rodrigues Filho; Evangelos Pournaras,,,sissy2018.txt
+5,2018,paper,Security Issues in Self-Improving System Integration - Challenges and Solution Strategies,Henner Heck; Bernhard Sick; Sven Tomforde,,,sissy2018.txt
+5,2018,paper,SATISFy: Towards a Self-Learning Analyzer for Time Series Forecasting in Self-Improving Systems,Christian Krupitzer; Martin Pfannemüller; Jean Kaddour; Christian Becker,,,sissy2018.txt
+5,2018,paper,Coopetitive Soft Gating Ensemble,Jens Schreiber; Maarten Bieshaar; Andre Gensler; Bernhard Sick; Stephan Deist,,,sissy2018.txt
+5,2018,paper,Aspects of Measuring and Evaluating the Integration Status of a (Sub-)System at Runtime,Christian Gruhl; Sven Tomforde; Bernhard Sick,,,sissy2018.txt
+5,2018,paper,A Concept for Proactive Knowledge Construction in Self-Learning Autonomous Systems,Anthony Stein; Sven Tomforde; Ada Diaconescu; Jörg Hähner; Christian Müller-Schloer,,,sissy2018.txt
+5,2018,paper,Adaptive Coordination to Complete Mission Goals,Sharmin Jahan; Charles Walter; Sarra M. Alqahtani; Rose F. Gamble,,,sissy2018.txt
+5,2018,paper,Using Game Theory to Manage Self-Aware Unmanned Aerial Systems,Venkata Mandadapu; Christopher Stewart,,,sissy2018.txt
+5,2018,paper,Outriggers and Training Wheels for Cooperating Systems,Christopher Landauer,,,sissy2018.txt
+5,2018,paper,What Reasonable Guarantees Can We Make for a SISSY System,Kirstie L. Bellman,,,sissy2018.txt
+5,2018,paper,Improving Security and Interoperability of Interwoven Systems through Rigorous Selective Encapsulation of Critical Physical Resources,Phyllis R. Nelson,,,sissy2018.txt
+5,2018,paper,Levels of Networked Self-Awareness,Lukas Esterle; John N. A. Brown,,,sissy2018.txt
+6,2019,paper,Self-Improving System Integration - On a Definition and Characteristics of the Challenge,Kirstie L. Bellman; Christian Gruhl; Christopher Landauer; Sven Tomforde,,,sissy2019.txt
+6,2019,paper,Code Synthesis in Self-Improving Software Systems,Roberto Rodrigues Filho; Alexander Wild; Barry Porter,,,sissy2019.txt
+6,2019,paper,Emerging Self-Integration through Coordination of Autonomous Adaptive Systems,Veronika Lesch; Christian Krupitzer; Sven Tomforde,,,sissy2019.txt
+6,2019,paper,"Degrees of Intimacy in SiSSy Systems ""How to Join a Team""",Christopher Landauer,,,sissy2019.txt
+6,2019,paper,Towards History-Aware Self-Adaptation with Explanation Capabilities,Antonio García-Domínguez; Nelly Bencomo; Juan Marcelo Parra-Ullauri; Luis Hernán García Paucar,,,sissy2019.txt
+6,2019,paper,Strategies for Helping SISSY Systems Deal with Knowledge Gaps and Unknowns,Kirstie L. Bellman,,,sissy2019.txt
+6,2019,paper,"""When you Believe in Things that you don't Understand"": the Effect of Cross-Generational Habits on Self-Improving System Integration",Chloe M. Barnes; Lukas Esterle; John N. A. Brown,,,sissy2019.txt
+6,2019,paper,Transfer Learning is a Crucial Capability of Intelligent Systems Self-Integrating at Runtime,Anthony Stein; Sven Tomforde,,,sissy2019.txt
+6,2019,paper,Crossing the Adaptation Boundaries of Distinct Testbeds,Charles Walter; Rose F. Gamble,,,sissy2019.txt
+6,2019,paper,Test Beds for Component Integration in Energy Systems,Birger Becker; Sebastian Kochanneck; Hartmut Schmeck,,,sissy2019.txt
+6,2019,paper,CARS: A Wrappings-Based Test Bed for Self* Cyber-Physical Systems and Their Integration,Phyllis R. Nelson,,,sissy2019.txt
+6,2019,paper,Integration of Pervasive Platforms with iCasa,Philippe Lalanda; Ada Diaconescu,,,sissy2019.txt
+6,2019,paper,CHARIOT - Towards a Continuous High-Level Adaptive Runtime Integration Testbed,Chloe M. Barnes; Kirstie L. Bellman; Jean Botev; Ada Diaconescu; Lukas Esterle; Christian Gruhl; Christopher Landauer; Peter R. Lewis; Phyllis R. Nelson; Anthony Stein; Christopher Stewart; Sven Tomforde,,,sissy2019.txt
+6,2019,panel,SISSY Systems Testbeds,Rose F. Gamble; Hartmut Schmeck; Phyllis R. Nelson; Christopher Stewart; Ada Diaconescu,,,sissy2019.txt
+7,2020,paper,"Fairness, Performance, and Robustness: Is There a CAP Theorem for Self-adaptive and Self-organising Systems?",Sven Tomforde; Christian Gruhl,,,sissy2020.txt
+7,2020,paper,Self-Integration in Mediated-Reality Systems: a Socio-Technical Perspective,Jean Botev,,,sissy2020.txt
+7,2020,paper,The Competence Awareness Window: Knowing what I can and cannot do,Lukas Esterle; John N. A. Brown,,,sissy2020.txt
+7,2020,paper,Normal-Wishart Clustering for Novelty Detection,Christian Gruhl; Jörn Schmeißing; Sven Tomforde; Bernhard Sick,,,sissy2020.txt
+7,2020,paper,2020 Hindsight: Systems Need to Determine Whether or Not They Did Their Best,Kirstie L. Bellman,,,sissy2020.txt
+7,2020,paper,Opportunistic Meta-Learning: A Case Study for Quality Assurance in Industry 4.0 Environments,Simon Reichhuber; Sven Tomforde,,,sissy2020.txt
+7,2020,paper,"I'm already optimal: the Dunning-Kruger Effect, Sociogenesis, and Self-Integration",John N. A. Brown; Lukas Esterle,,,sissy2020.txt
+7,2020,paper,A Cognitive Control System for Managing Runtime Uncertainty in Self-Integrating Autonomic Systems,Marius Pol; Ada Diaconescu,,,sissy2020.txt
+7,2020,paper,Situational Trust in Self-aware Collaborating Systems,Alessandro Vittorio Papadopoulos; Lukas Esterle,,,sissy2020.txt
+7,2020,paper,Toward a Negotiation Framework for Self-Integration,Ian Riley; Sharmin Jahan; Rose F. Gamble,,,sissy2020.txt
+7,2020,paper,Teaming With Self-Integrating Systems,Christopher Landauer,,,sissy2020.txt
+7,2020,paper,Predictive Autonomous Runtime Modeling for Interwoven Systems,Phyllis R. Nelson,,,sissy2020.txt
+7,2020,paper,A Decentralized Approach to Explanatory Artificial Intelligence for Autonomic Systems,Étienne Houzé; Ada Diaconescu; Jean-Louis Dessalles; David Menga; Mathieu Schumann,,,sissy2020.txt
+7,2020,panel,What can I do? What did I do? A SISSY system perspective,Kirstie L. Bellman; Lukas Esterle; John N. A. Brown; Sven Tomforde; Christian Gruhl,,,sissy2020.txt
+7,2020,panel,Human inspirations for SISSY systems,John N. A. Brown; Lukas Esterle; Jean Botev; Phyllis R. Nelson; Alessandro Vittorio Papadopoulos,,,sissy2020.txt
+7,2020,panel,Teaming with the Unexpected,Christopher Landauer; Ian Riley; Sharmin Jahan; Rose F. Gamble; Simon Reichhuber; Sven Tomforde,,,sissy2020.txt
+7,2020,panel,Detecting and Dealing with the Unexpected,Christian Gruhl; Sven Tomforde; Bernhard Sick; Jörn Schmeißing; Étienne Houzé; Ada Diaconescu; Jean-Louis Dessalles; David Menga; Mathieu Schumann; Marius Pol,,,sissy2020.txt
+8,2021,paper,AI - Based On The Fly Design of Experiments in Physics and Engineering,Kristina Dingel; Alexander Liehr; M. Vogel; Sebastian Degener; David Meier; Thoralf Niendorf; Arno Ehresmann; Bernhard Sick,,,sissy2021.txt
+8,2021,paper,An Information-oriented View of Multi-Scale Systems,Ada Diaconescu; Louisa Jane Di Felice; Patricia Mellodge,,,sissy2021.txt
+8,2021,paper,Augmented Collective Digital Twins for Self-Organising Cyber-Physical Systems,Roberto Casadei; Andrea Placuzzi; Mirko Viroli; Danny Weyns,,,sissy2021.txt
+8,2021,paper,Digital Shadows in Self-Improving System Integration: A Concept U sing Generative Modelling,Ghassan Al-Falouji; Christian Gruhl; Sven Tomforde,,,sissy2021.txt
+8,2021,paper,Digital twins for collaboration and self-integration,Lukas Esterle; Cláudio Gomes; Mirgita Frasheri; Henrik Ejersbo; Sven Tomforde; Peter Gorm Larsen,,,sissy2021.txt
+8,2021,paper,Learn to Sense vs. Sense to Learn: A System Self-Integration Approach,Davide Andrea Guastella; Evangelos Pournaras,,,sissy2021.txt
+8,2021,paper,Modeling and Integration for Complex Systems,Christopher Landauer,,,sissy2021.txt
+8,2021,paper,Multi - Level Online Learning and Reasoning for Self-Integrating Systems,Marius Pol; Ada Diaconescu,,,sissy2021.txt
+8,2021,paper,OHODIN - Online Anomaly Detection for Data Streams,Christian Gruhl; Sven Tomforde,,,sissy2021.txt
+8,2021,paper,Six Software Engineering Principles for Smarter Cyber-Physical Systems,Danny Weyns; Tomás Bures; Radu Calinescu; Barnaby Craggs; John S. Fitzgerald; David Garlan; Bashar Nuseibeh; Liliana Pasquale; Awais Rashid; Ivan Ruchkin; Bradley R. Schmerl,,,sissy2021.txt
+8,2021,paper,The Problem with Real-World Novelty Detection - Issues in Multivariate Probabilistic Models,Christian Gruhl; Abdul Hannan; Zhixin Huang; Chandana Nivarthi; Stephan Vogt,,,sissy2021.txt
+8,2021,paper,Towards a Method for Characterizing and Improving Integration among Different Systems,Kirstie L. Bellman,,,sissy2021.txt
+8,2021,paper,Towards a Plug-In Architecture to Enable Self-Adaptation through Middleware,Sharmin Jahan; Ian Riley; Alonzo Sabino; Rose F. Gamble,,,sissy2021.txt
+8,2021,paper,Verification and Uncertainties in Self-integrating System,Lukas Esterle; Barry Porter; Jim Woodcock,,,sissy2021.txt
+8,2021,session,Session 1,Ada Diaconescu,,,sissy2021.txt
+8,2021,session,Session 2,Kirstie L. Bellman,,,sissy2021.txt
+8,2021,session,Session 3,Lukas Esterle,,,sissy2021.txt
+8,2021,session,Session 4,Sven Tomforde,,,sissy2021.txt
+9,2022,paper,Self-modeling - a practical example of why it's hard,Phyllis R. Nelson; Kirstie L. Bellman; Christopher Landauer,,,sissy2022.txt
+9,2022,paper,Towards Modular Digital Twins of Robot Systems,Daniella Tola; Till Böttjer; Peter Gorm Larsen; Lukas Esterle,,,sissy2022.txt
+9,2022,paper,Identifying Adaptation Changes in Collections of Self-Adaptive Systems,Martin Goller; Sven Tomforde,,,sissy2022.txt
+9,2022,paper,A Heuristic for an Online Applicability of Anomaly Detection Techniques,Ghassan Al-Falouji; Christian Gruhl; Torben Neumann; Sven Tomforde,,,sissy2022.txt
+9,2022,paper,Using Design Questions to Analyze System Adaptation Potential,Allen Marshall; Ian Riley; Logan Quirk; Rose F. Gamble,,,sissy2022.txt
+9,2022,paper,Lensing: It is All About Perspective,Ada Diaconescu; David King; Kirstie L. Bellman; Christopher Landauer; Phyllis R. Nelson,,,sissy2022.txt
+9,2022,paper,Self-Aware Microsystems,Christian Gruhl; Sven Tomforde; Bernhard Sick,,,sissy2022.txt
+9,2022,session,Session 1,Ada Diaconescu,,,sissy2022.txt
+9,2022,session,Session 2,Lukas Esterle,,,sissy2022.txt
+9,2022,session,Session 4,Kirstie L. Bellman,,,sissy2022.txt
+10,2023,paper,A Data-Driven Approach for Modeling Unknown Multi-Scale Systems,Marius Pol; Ada Diaconescu,,,sissy2023.txt
+10,2023,paper,Abnormal Behaviour Detection of Self-Adaptive Agents in Traffic Environments,Martin Goller; Ingo Thomsen; Ghassan Al-Falouji; Sven Tomforde,,,sissy2023.txt
+10,2023,paper,Disjoint Lookups in Kademlia for Random IDs,Henner Heck; Arno Wacker,,,sissy2023.txt
+10,2023,paper,Engage-Envision-Enact: Self-Organised Governance for Self-Improving Socio-Technical Systems,Asimina Mertzani; Matthew Scott; Ciske Smit; Jeremy Pitt,,,sissy2023.txt
+10,2023,paper,From Social Robots to Autonomous Surface Vessels' Navigation,Ghassan Al-Falouji; Tom Beyer; Sven Tomforde,,,sissy2023.txt
+10,2023,paper,Self-Explanation as a Basis for Self-Integration - The Autonomous Passenger Ferry Scenario,Ghassan Al-Falouji; Lukas Haschke; Dirk Nowotka; Sven Tomforde,,,sissy2023.txt
+10,2023,paper,Self- Integration and Agent Compatibility,Christian Gruhl; Bernhard Sick,,,sissy2023.txt
+10,2023,paper,Semi-Automatic Integration of Little Languages,Christopher Landauer,,,sissy2023.txt
+10,2023,paper,The Development of Play and Self* Systems,Kirstie L. Bellman,,,sissy2023.txt
+10,2023,paper,Self-Adaptive Large Language Model (LLM)-Based Multiagent Systems,Nathalia Moraes do Nascimento; Paulo S. C. Alencar; Donald D. Cowan,,,sissy2023.txt
+10,2023,panel,How Hard Can It Be - Very! Having self-aware systems correct their models,Phyllis R. Nelson; Christopher Landauer; Sebastian Götz,,,sissy2023.txt
+10,2023,session,Social aspects of SISSY systems,Ada Diaconescu,,,sissy2023.txt
+10,2023,session,Runtime analysis and modelling of SISSY systems,Lukas Esterle,,,sissy2023.txt
+10,2023,session,Agent interaction and communication,Kirstie L. Bellman,,,sissy2023.txt
+11,2024,paper,The Idea of Optimization for Self-Improving Systems,Aishwaryaprajna; Kirstie L. Bellman; Christopher Landauer,,,sissy2024.txt
+11,2024,paper,Steering Towards Maritime Safety with True Motion Predictions Ensemble,Ghassan Al-Falouji; Tom Beyer; Shang Gao; Sven Tomforde,,,sissy2024.txt
+11,2024,paper,Self-Aware Control for Autonomous Underwater Vehicles,Jens Decke; Florian Gerland; Thomas Schomberg; Olaf Wünsch; Bernhard Sick; Christian Gruhl,,,sissy2024.txt
+11,2024,paper,An Agent-Based Model of Directional Multi-Herds,Denys Grushchak; Jenna Kline; Danilo Pianini; Nicolas Farabegoli,,,sissy2024.txt
+11,2024,paper,Integrating Objective Functions in Self-Modeling Systems,Christopher Landauer,,,sissy2024.txt
+11,2024,paper,Multi-Paradigm Integration for the BDI Resurgence,Danilo Pianini; Martina Baiardi; Samuele Burattini; Giovanni Ciatto,,,sissy2024.txt
+11,2024,paper,Towards Adaptive Trajectories for Mixed Autonomous and Human-Operated Ships,Danilo Pianini; Sven Tomforde,,,sissy2024.txt
+11,2024,paper,A Roadmap for Causality Research in Complex Adaptive Systems,Samuel Reyd; Ada Diaconescu; Jean-Louis Dessalles; Lukas Esterle,,,sissy2024.txt
+11,2024,paper,Towards a Hybrid Architecture for Self-Adaptive and Self-Organizing Systems,Pia Schweizer; Jonas Lange; Elia Henrichs; Sven Tomforde; Christian Krupitzer,,,sissy2024.txt
+11,2024,panel,SISSY Challenges for Socio-Technical Systems,Asimina Mertzani; Jeremy Pitt; Kirstie L. Bellman; Ada Diaconescu,,,sissy2024.txt
+12,2025,paper,Intelligent Value-Co-Creation for Cross-Domain and Cross-Perspective Data Fusion in Socio-Technical Systems: Challenges and Future Research Avenues,Sarah Oeste-Reiss; Sven Tomforde,,,sissy2025.txt
+12,2025,paper,Self-Evaluation can Help Agents Meet Social Expectations,Parisa Salmani; Peter R. Lewis,,,sissy2025.txt
+12,2025,paper,CoMPass: A Roadmap to Collaborative Perception and Autonomy in Maritime Systems,Ghassan Al-Falouji; Martina Baiardi; Danilo Pianini; Sven Tomforde,,,sissy2025.txt
+12,2025,paper,The Underpinnings for Cooperation: Going from Integrated to Cooperating,Kirstie L. Bellman; Ada Diaconescu; Phyllis R. Nelson; David W. King; Christopher Landauer,,,sissy2025.txt
+12,2025,paper,Science Beyond Quantification? Integrating Objective and Subjective Views in Unpredictable Worlds,Ada Diaconescu; Marc Delepouve; Emmanuel Ferrand,,,sissy2025.txt
+12,2025,paper,Towards Self-Adaptive Monitoring of Storage Environments with Distributed Sensor Systems,Elia Henrichs; Florian Stoll; Christian Krupitzer,,,sissy2025.txt
+12,2025,paper,Revisiting Artificial Brains,David W. King,,,sissy2025.txt
+12,2025,paper,Complexity Magnifiers Simplify Environment Models,Christopher Landauer,,,sissy2025.txt
+12,2025,paper,A Hybrid Architecture for an Autonomous Maritime Water-Taxi Fleet,Jonas Lange; Pia Schweizer; Ghassan Al-Falouji; Christian Krupitzer; Sven Tomforde,,,sissy2025.txt
+12,2025,paper,Multi-Perspective Explanations for Multi-Agent Systems,Nathan Lloyd; Peter R. Lewis,,,sissy2025.txt
+12,2025,paper,Think Before You Act: Popperian Expectations for Adaptive Agents,John R. E. Mills; Peter R. Lewis,,,sissy2025.txt
+12,2025,paper,Adding Biologically-Inspired Design Approaches to Engineered Systems,Phyllis R. Nelson; Kirstie L. Bellman; Christopher Landauer,,,sissy2025.txt
+13,2026,paper,Self-Adaptive Information Sharing in Heterogeneous Vehicular Multi-Agent Systems,Martina Baiardi; Danilo Pianini; Elsy Kaddoum; Valérie Camps,,,sissy2026.txt
+13,2026,paper,Toward Safe Aggregate Computing: A Distributed Control-Theoretic Safety Filter for Robot Swarms,Angela Cortecchia; Alessandro Vittorio Papadopoulos; Danilo Pianini,,,sissy2026.txt
+13,2026,paper,Hybrid Clumping: a Self-integration Basis for Complex Structures and Collective Dynamics,Ada Diaconescu; Kirstie L. Bellman; Christopher Landauer; Phyllis R. Nelson; David W. King,,,sissy2026.txt
+13,2026,paper,Controller Architecture Variants for Robust Self-Organizing Energy Systems,Emilie Frost; Astrid Nieße,,,sissy2026.txt
+13,2026,paper,Learning-enabled hybrid multi-agent coordination for resilient self-integrating systems,Elsy Kaddoum; Ghassan Al-Falouji; Martina Baiardi; Danilo Pianini; Sven Tomforde,,,sissy2026.txt
+13,2026,paper,Emergent Multi-Behavior Strategies in Swarm Agents from Foraging-Predator Pressures,Gilbert L. Peterson; David W. King,,,sissy2026.txt
+13,2026,paper,Real-World Adaptation of a Swarm Algorithm for Different Following Formations using ROS2-based Crazyflie Drones,Oliver Kosak; Philipp Kastenmüller; Vinzenz Malke; Felix Nebel; Wolfgang Reif,,,sissy2026.txt
+13,2026,paper,Distributed Online Allocation of Robot Teams for Flexible Manufacturing,Christian Lehner; Oliver Kosak; Hella Ponsar; Liliane Knof; Wolfgang Reif,,,sissy2026.txt
+13,2026,paper,Popperian Expectations for One-Shot Adaptation in Dynamic Environments,John R. E. Mills; Peter R. Lewis,,,sissy2026.txt
+13,2026,paper,Progressive MAPE-K with Simulation-in-the-Loop RL Retraining for Autonomous Robots,Sahar Nasimi Nezhad; Cláudio Gomes; Thomas Wright; Lukas Esterle; Bert Van Acker; Paul De Meulenaere,,,sissy2026.txt
+13,2026,paper,Interventions Matter: the Role of Sampling Distributions in Detecting Causal Emergence,Samuel Reyd; Ada Diaconescu; Jean-Louis Dessalles,,,sissy2026.txt
+13,2026,paper,Decision Interpretability for Evolutionary Rule Learning-based Controllers in Self-Adaptive and Self-Improving Systems,Connor Schönberner; Sven Tomforde; Michael Heider,,,sissy2026.txt
+13,2026,paper,Agency-oriented Layering of Models in Self-Integrating Systems,Matt Selway; Rebecca Morgan; Wolfgang Mayer; Georg Grossmann; Markus Stumptner,,,sissy2026.txt
+13,2026,paper,A Vision of System-level Adaptation in Digital Twin Networks,Prasad Talasila; Riccardo Sieve; Roberto Casadei; Samuele Burattini; Lukas Esterle,,,sissy2026.txt
+13,2026,paper,Human-Centred Organic Computing Systems,Sebastian von Mammen; Michael Heider; Christian Krupitzer; Anthony Stein; Gregor Schiele; Sven Tomforde; Stefan Wildermann,,,sissy2026.txt
+13,2026,paper,"Perspective-Driven Anomaly Detection in Self-Organising Systems: Central, Regional, Decentral?",Svea Wisy; Sven Tomforde,,,sissy2026.txt
